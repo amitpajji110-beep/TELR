@@ -1,0 +1,697 @@
+date,employee_name,employee_id,link,status,sent_time,expiry_time,done_time,cancelled_time,expired_time,note,by_name,by_id
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=c6c2bbb3-bd79-4cda-9710-31b8c23ac077&language=en_IN#,pending,2025-12-24 00:03:21,2025-12-24 00:08:21,,,,Assigned,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=c6c2bbb3-bd79-4cda-9710-31b8c23ac077&language=en_IN#,done,,,2025-12-24 00:03:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1601b7f4-ce73-4493-bc3d-23406ef6debc&language=en_IN#,pending,2025-12-24 00:03:32,2025-12-24 00:08:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1601b7f4-ce73-4493-bc3d-23406ef6debc&language=en_IN#,done,,,2025-12-24 00:03:35,,,Copied ✅,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=a15b490e-5503-41c6-bac8-32d512ee0e8d&language=en_IN#,pending,2025-12-24 00:06:23,2025-12-24 00:11:23,,,,Assigned,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=a15b490e-5503-41c6-bac8-32d512ee0e8d&language=en_IN#,done,,,2025-12-24 00:06:26,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c9109d4e-34a6-400f-b3a1-c9cc57dde37a&language=en_IN#,pending,2025-12-24 00:13:25,2025-12-24 00:18:25,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c9109d4e-34a6-400f-b3a1-c9cc57dde37a&language=en_IN#,done,,,2025-12-24 00:13:29,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=daf7e4c6-5ba0-4519-800f-991755788750&language=en_IN#,pending,2025-12-24 00:14:12,2025-12-24 00:19:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=daf7e4c6-5ba0-4519-800f-991755788750&language=en_IN#,done,,,2025-12-24 00:14:17,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=691816c6-974d-43fe-bba6-90e8e8ba7909&language=en_IN#,pending,2025-12-24 00:15:14,2025-12-24 00:20:14,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=691816c6-974d-43fe-bba6-90e8e8ba7909&language=en_IN#,done,,,2025-12-24 00:15:23,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=046e8485-29ae-4fc5-a312-3de7dd2b3dd8&language=en_IN#,pending,2025-12-24 10:58:44,2025-12-24 11:03:44,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=046e8485-29ae-4fc5-a312-3de7dd2b3dd8&language=en_IN#,done,,,2025-12-24 10:58:47,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=898872a9-40b6-4f1d-9c44-d67ae50e1a41&language=en_IN#,pending,2025-12-24 11:02:57,2025-12-24 11:07:57,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=898872a9-40b6-4f1d-9c44-d67ae50e1a41&language=en_IN#,done,,,2025-12-24 11:02:59,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=e5356630-ca8e-4b98-ba74-a55d0958be52&language=en_IN#,pending,2025-12-24 11:05:24,2025-12-24 11:10:24,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=e5356630-ca8e-4b98-ba74-a55d0958be52&language=en_IN#,done,,,2025-12-24 11:05:27,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=86e43d35-074a-48b2-8e4d-0974b4d6ea9a&language=en_IN#,pending,2025-12-24 11:07:46,2025-12-24 11:12:46,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=86e43d35-074a-48b2-8e4d-0974b4d6ea9a&language=en_IN#,done,,,2025-12-24 11:07:49,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=9fc67c56-62f8-4019-9c0b-060717abdab1&language=en_IN#,pending,2025-12-24 11:10:25,2025-12-24 11:15:25,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=9fc67c56-62f8-4019-9c0b-060717abdab1&language=en_IN#,done,,,2025-12-24 11:10:33,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=785b1585-df38-4342-88d3-a28aad18e4c6&language=en_IN#,pending,2025-12-24 11:11:10,2025-12-24 11:16:10,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=785b1585-df38-4342-88d3-a28aad18e4c6&language=en_IN#,done,,,2025-12-24 11:11:13,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=800f6010-c55b-44a6-94d5-c43b76243763&language=en_IN#,pending,2025-12-24 11:14:42,2025-12-24 11:19:42,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=800f6010-c55b-44a6-94d5-c43b76243763&language=en_IN#,done,,,2025-12-24 11:14:44,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=a5bf0d5c-9f73-4d26-8606-012d653f7cde&language=en_IN#,pending,2025-12-24 11:14:58,2025-12-24 11:19:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=a5bf0d5c-9f73-4d26-8606-012d653f7cde&language=en_IN#,done,,,2025-12-24 11:15:00,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1cff1c59-e9ad-471b-868b-54301faaeddc&language=en_IN#,pending,2025-12-24 11:15:20,2025-12-24 11:20:20,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=ab657fe6-d1ff-4013-883c-6c9bf1cfa83f&language=en_IN#,pending,2025-12-24 11:15:22,2025-12-24 11:20:22,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=ab657fe6-d1ff-4013-883c-6c9bf1cfa83f&language=en_IN#,done,,,2025-12-24 11:15:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1cff1c59-e9ad-471b-868b-54301faaeddc&language=en_IN#,done,,,2025-12-24 11:15:26,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=d44623de-bac9-4bdc-9376-6cd691c0d4c3&language=en_IN#,pending,2025-12-24 11:18:12,2025-12-24 11:23:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=d44623de-bac9-4bdc-9376-6cd691c0d4c3&language=en_IN#,done,,,2025-12-24 11:18:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=dffc8570-8d28-47c1-98f3-142a6966e19d&language=en_IN#,pending,2025-12-24 11:18:58,2025-12-24 11:23:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=dffc8570-8d28-47c1-98f3-142a6966e19d&language=en_IN#,done,,,2025-12-24 11:19:01,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=6701d06a-b9aa-48c9-9573-d1f5c8c30712&language=en_IN#,pending,2025-12-24 11:20:04,2025-12-24 11:25:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=6701d06a-b9aa-48c9-9573-d1f5c8c30712&language=en_IN#,done,,,2025-12-24 11:20:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=188e222c-2d56-45e5-a19b-2b44d0e8e043&language=en_IN#,pending,2025-12-24 11:21:05,2025-12-24 11:26:05,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=188e222c-2d56-45e5-a19b-2b44d0e8e043&language=en_IN#,done,,,2025-12-24 11:21:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1ed23994-511f-4cd2-bc17-deb12c85d995&language=en_IN#,pending,2025-12-24 11:21:58,2025-12-24 11:26:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1ed23994-511f-4cd2-bc17-deb12c85d995&language=en_IN#,done,,,2025-12-24 11:22:02,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=442efa8b-ffa0-4285-b7ab-fb284ca7e468&language=en_IN#,pending,2025-12-24 11:22:23,2025-12-24 11:27:23,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=442efa8b-ffa0-4285-b7ab-fb284ca7e468&language=en_IN#,done,,,2025-12-24 11:22:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=95fd77ce-04d7-4549-abd2-8fcde73e1681&language=en_IN#,pending,2025-12-24 11:23:51,2025-12-24 11:28:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=95fd77ce-04d7-4549-abd2-8fcde73e1681&language=en_IN#,done,,,2025-12-24 11:23:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=25498600-3769-437e-bc54-228ba0317c6c&language=en_IN#,pending,2025-12-24 11:25:06,2025-12-24 11:30:06,,,,Assigned,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=25498600-3769-437e-bc54-228ba0317c6c&language=en_IN#,done,,,2025-12-24 11:25:09,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=b03aa854-2978-457f-b194-079ec043c3b4&language=en_IN#,pending,2025-12-24 11:25:44,2025-12-24 11:30:44,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=b03aa854-2978-457f-b194-079ec043c3b4&language=en_IN#,done,,,2025-12-24 11:25:47,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=a8138767-f106-4438-bbe1-484ad5980cd9&language=en_IN#,pending,2025-12-24 11:26:02,2025-12-24 11:31:02,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=a8138767-f106-4438-bbe1-484ad5980cd9&language=en_IN#,done,,,2025-12-24 11:26:04,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=386fa140-c14f-4857-8981-3e8c04dc5d2a&language=en_IN#,pending,2025-12-24 11:27:27,2025-12-24 11:32:27,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=386fa140-c14f-4857-8981-3e8c04dc5d2a&language=en_IN#,done,,,2025-12-24 11:27:30,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=2647bc67-3bc9-4072-bd36-4df04664ab93&language=en_IN#,pending,2025-12-24 11:28:59,2025-12-24 11:33:59,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=2647bc67-3bc9-4072-bd36-4df04664ab93&language=en_IN#,done,,,2025-12-24 11:29:01,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=0b1cc758-cfe7-45d3-ba2b-fce8046a0b1d&language=en_IN#,pending,2025-12-24 11:29:03,2025-12-24 11:34:03,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=0b1cc758-cfe7-45d3-ba2b-fce8046a0b1d&language=en_IN#,done,,,2025-12-24 11:29:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=971ae5b0-6cc6-4ee5-b651-573ac41c6b79&language=en_IN#,pending,2025-12-24 11:30:16,2025-12-24 11:35:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=971ae5b0-6cc6-4ee5-b651-573ac41c6b79&language=en_IN#,done,,,2025-12-24 11:30:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cd2ae611-5bf1-44c5-872f-20edab6dc7fe&language=en_IN#,pending,2025-12-24 11:31:19,2025-12-24 11:36:19,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cd2ae611-5bf1-44c5-872f-20edab6dc7fe&language=en_IN#,done,,,2025-12-24 11:34:31,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=ca75aedd-b267-49e5-8e13-cf8eaa2ca932&language=en_IN#,pending,2025-12-24 11:34:37,2025-12-24 11:39:37,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=9018571a-51b2-4b8d-81b9-a5e423b6aa21&language=en_IN#,pending,2025-12-24 11:34:45,2025-12-24 11:39:45,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=ca75aedd-b267-49e5-8e13-cf8eaa2ca932&language=en_IN#,done,,,2025-12-24 11:34:48,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=f25addf3-7cb3-4ff8-ac94-2b68a9bd632b&language=en_IN#,pending,2025-12-24 11:34:51,2025-12-24 11:39:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=f25addf3-7cb3-4ff8-ac94-2b68a9bd632b&language=en_IN#,done,,,2025-12-24 11:34:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0cbeb0fb-efe3-493f-b561-2d184fe9c39a&language=en_IN#,pending,2025-12-24 11:37:16,2025-12-24 11:42:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0cbeb0fb-efe3-493f-b561-2d184fe9c39a&language=en_IN#,done,,,2025-12-24 11:37:19,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=10e0b203-cf08-41e6-945b-704d1c59527e&language=en_IN#,pending,2025-12-24 11:37:28,2025-12-24 11:42:28,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=10e0b203-cf08-41e6-945b-704d1c59527e&language=en_IN#,done,,,2025-12-24 11:37:30,,,Copied ✅,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=e01c4767-6714-4fcf-9c82-95eec90926ec&language=en_IN#,pending,2025-12-24 11:37:48,2025-12-24 11:42:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=e01c4767-6714-4fcf-9c82-95eec90926ec&language=en_IN#,done,,,2025-12-24 11:37:51,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=9018571a-51b2-4b8d-81b9-a5e423b6aa21&language=en_IN#,done,,,2025-12-24 11:37:58,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=e4354859-bad5-45e4-ae02-f69df367f0ed&language=en_IN#,pending,2025-12-24 11:39:01,2025-12-24 11:44:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=e4354859-bad5-45e4-ae02-f69df367f0ed&language=en_IN#,done,,,2025-12-24 11:39:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7b261ff2-036d-4d9c-9ac9-1d21b1ab8335&language=en_IN#,pending,2025-12-24 11:40:11,2025-12-24 11:45:11,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7b261ff2-036d-4d9c-9ac9-1d21b1ab8335&language=en_IN#,done,,,2025-12-24 11:40:16,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=3779518e-0fb0-44ab-8cc6-e48bbc1b2bc4&language=en_IN#,pending,2025-12-24 11:45:06,2025-12-24 11:50:06,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=3779518e-0fb0-44ab-8cc6-e48bbc1b2bc4&language=en_IN#,done,,,2025-12-24 11:45:09,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2df8633a-df4f-4481-9019-073f5b36cacd&language=en_IN#,pending,2025-12-24 11:45:12,2025-12-24 11:50:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2df8633a-df4f-4481-9019-073f5b36cacd&language=en_IN#,done,,,2025-12-24 11:45:17,,,Copied ✅,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=fb0940c7-30a9-4684-9e94-89e2ed0902dc&language=en_IN#,pending,2025-12-24 11:45:20,2025-12-24 11:50:20,,,,Assigned,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=fb0940c7-30a9-4684-9e94-89e2ed0902dc&language=en_IN#,done,,,2025-12-24 11:45:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=810b4200-666d-406b-89a2-57056f5f3fb1&language=en_IN#,pending,2025-12-24 11:46:07,2025-12-24 11:51:07,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=810b4200-666d-406b-89a2-57056f5f3fb1&language=en_IN#,done,,,2025-12-24 11:46:10,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=6d6426d9-10bc-4a4e-aa5b-f39219e8a46e&language=en_IN#,pending,2025-12-24 11:48:17,2025-12-24 11:53:17,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=6d6426d9-10bc-4a4e-aa5b-f39219e8a46e&language=en_IN#,done,,,2025-12-24 11:48:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=5f70ef1e-506b-49b6-a914-595e28f8c6ed&language=en_IN#,pending,2025-12-24 11:48:22,2025-12-24 11:53:22,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=5f70ef1e-506b-49b6-a914-595e28f8c6ed&language=en_IN#,done,,,2025-12-24 11:48:24,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=84621280-bac9-4870-b955-36cdd35b2b7c&language=en_IN#,pending,2025-12-24 11:48:44,2025-12-24 11:53:44,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=84621280-bac9-4870-b955-36cdd35b2b7c&language=en_IN#,done,,,2025-12-24 11:48:46,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a9edad9a-32e1-4956-8e65-1b1d48a38f25&language=en_IN#,pending,2025-12-24 11:53:04,2025-12-24 11:58:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a9edad9a-32e1-4956-8e65-1b1d48a38f25&language=en_IN#,done,,,2025-12-24 11:53:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=6eca4738-d952-440c-8586-4a5c38d91fc7&language=en_IN#,pending,2025-12-24 11:55:32,2025-12-24 12:00:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=6eca4738-d952-440c-8586-4a5c38d91fc7&language=en_IN#,done,,,2025-12-24 11:55:36,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=86216f33-972f-4fdf-989f-39df6ccfca64&language=en_IN#,pending,2025-12-24 11:56:53,2025-12-24 12:01:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=86216f33-972f-4fdf-989f-39df6ccfca64&language=en_IN#,done,,,2025-12-24 11:56:56,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=254102f8-eefb-4193-9059-95a8150c2b98&language=en_IN#,pending,2025-12-24 11:58:15,2025-12-24 12:03:15,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=254102f8-eefb-4193-9059-95a8150c2b98&language=en_IN#,done,,,2025-12-24 11:58:19,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=f2375f26-a224-4a97-8f85-188e3c995dd0&language=en_IN#,pending,2025-12-24 11:58:33,2025-12-24 12:03:33,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=f2375f26-a224-4a97-8f85-188e3c995dd0&language=en_IN#,done,,,2025-12-24 11:58:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=ba9eaf47-6472-4ff6-915c-e43437288d49&language=en_IN#,pending,2025-12-24 11:59:53,2025-12-24 12:04:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=ba9eaf47-6472-4ff6-915c-e43437288d49&language=en_IN#,done,,,2025-12-24 11:59:56,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8cd8624c-d205-444f-988a-81137417008b&language=en_IN#,pending,2025-12-24 12:00:59,2025-12-24 12:05:59,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=60cba5df-e4b6-4c9a-8ce8-6d6172f4506a&language=en_IN#,pending,2025-12-24 12:01:01,2025-12-24 12:06:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8cd8624c-d205-444f-988a-81137417008b&language=en_IN#,done,,,2025-12-24 12:01:02,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=60cba5df-e4b6-4c9a-8ce8-6d6172f4506a&language=en_IN#,done,,,2025-12-24 12:01:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=a157956d-94b8-4693-ae47-403a10ecd1af&language=en_IN#,pending,2025-12-24 12:01:32,2025-12-24 12:06:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=9e72fb70-dd50-439b-af12-a082dd3026b1&language=en_IN#,pending,2025-12-24 12:01:41,2025-12-24 12:06:41,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=9e72fb70-dd50-439b-af12-a082dd3026b1&language=en_IN#,done,,,2025-12-24 12:01:45,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a6bdc724-81e8-4ac3-8c9e-bb416e0d5b8d&language=en_IN#,pending,2025-12-24 12:02:18,2025-12-24 12:07:18,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a6bdc724-81e8-4ac3-8c9e-bb416e0d5b8d&language=en_IN#,done,,,2025-12-24 12:02:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=f92aff12-7130-451e-95a0-0124d1fc02a6&language=en_IN#,pending,2025-12-24 12:03:12,2025-12-24 12:08:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=f92aff12-7130-451e-95a0-0124d1fc02a6&language=en_IN#,done,,,2025-12-24 12:03:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=64192189-75c8-4871-9a85-9bd2c425dc5d&language=en_IN#,pending,2025-12-24 12:03:30,2025-12-24 12:08:30,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=a157956d-94b8-4693-ae47-403a10ecd1af&language=en_IN#,done,,,2025-12-24 12:03:32,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=64192189-75c8-4871-9a85-9bd2c425dc5d&language=en_IN#,done,,,2025-12-24 12:03:35,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cb47f5d6-a71a-491c-a5ce-ff8292fb5a08&language=en_IN#,pending,2025-12-24 12:03:37,2025-12-24 12:08:37,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cb47f5d6-a71a-491c-a5ce-ff8292fb5a08&language=en_IN#,done,,,2025-12-24 12:03:40,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=2c2dd42b-03fd-4276-9562-0075921ae1fa&language=en_IN#,pending,2025-12-24 12:04:41,2025-12-24 12:09:41,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=2c2dd42b-03fd-4276-9562-0075921ae1fa&language=en_IN#,done,,,2025-12-24 12:04:44,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=3331fa83-15af-4d3b-a2e6-26bda9d4c295&language=en_IN#,pending,2025-12-24 12:05:13,2025-12-24 12:10:13,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=3331fa83-15af-4d3b-a2e6-26bda9d4c295&language=en_IN#,done,,,2025-12-24 12:05:15,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=87a950e7-b879-4336-a74b-1ee4c57d80fe&language=en_IN#,pending,2025-12-24 12:05:37,2025-12-24 12:10:37,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=87a950e7-b879-4336-a74b-1ee4c57d80fe&language=en_IN#,done,,,2025-12-24 12:05:39,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=ee3387b4-edd0-4e1a-8881-e3cc0d4aa71e&language=en_IN#,pending,2025-12-24 12:05:58,2025-12-24 12:10:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=ee3387b4-edd0-4e1a-8881-e3cc0d4aa71e&language=en_IN#,done,,,2025-12-24 12:06:00,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=cb8c1293-17aa-4365-98e8-02e7bb653bee&language=en_IN#,pending,2025-12-24 12:07:32,2025-12-24 12:12:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=cb8c1293-17aa-4365-98e8-02e7bb653bee&language=en_IN#,done,,,2025-12-24 12:07:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=14e3f545-ba6d-41e7-8799-975afdee7308&language=en_IN#,pending,2025-12-24 12:08:43,2025-12-24 12:13:43,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=14e3f545-ba6d-41e7-8799-975afdee7308&language=en_IN#,done,,,2025-12-24 12:08:46,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=6890a185-5dd1-43bd-9428-19edc2f1ecf8&language=en_IN#,pending,2025-12-24 12:08:51,2025-12-24 12:13:51,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=a443438f-c56d-437b-abe3-bc3885ad7b2a&language=en_IN#,pending,2025-12-24 12:08:53,2025-12-24 12:13:53,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=6890a185-5dd1-43bd-9428-19edc2f1ecf8&language=en_IN#,done,,,2025-12-24 12:08:55,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=a443438f-c56d-437b-abe3-bc3885ad7b2a&language=en_IN#,done,,,2025-12-24 12:08:57,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c58a045f-9428-4667-ad28-350ff6450fb7&language=en_IN#,pending,2025-12-24 12:09:25,2025-12-24 12:14:25,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c58a045f-9428-4667-ad28-350ff6450fb7&language=en_IN#,done,,,2025-12-24 12:09:29,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=e3ccad51-b60d-49e7-a9f2-2c2661dd7f71&language=en_IN#,pending,2025-12-24 12:09:49,2025-12-24 12:14:49,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=e3ccad51-b60d-49e7-a9f2-2c2661dd7f71&language=en_IN#,done,,,2025-12-24 12:09:51,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=869a4916-7f4e-450b-ac22-86c1a64ac846&language=en_IN#,pending,2025-12-24 12:11:29,2025-12-24 12:16:29,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=ec82e145-0341-44fe-a5db-918b86d645b3&language=en_IN#,pending,2025-12-24 12:12:13,2025-12-24 12:17:13,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=ec82e145-0341-44fe-a5db-918b86d645b3&language=en_IN#,done,,,2025-12-24 12:12:16,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=fd60582a-faf9-42e4-8380-73b937c7e86d&language=en_IN#,pending,2025-12-24 12:12:22,2025-12-24 12:17:22,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=fd60582a-faf9-42e4-8380-73b937c7e86d&language=en_IN#,done,,,2025-12-24 12:12:25,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=be926b1d-2089-4a6d-b1b1-ae02e12366e1&language=en_IN#,pending,2025-12-24 12:12:28,2025-12-24 12:17:28,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=869a4916-7f4e-450b-ac22-86c1a64ac846&language=en_IN#,done,,,2025-12-24 12:13:43,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=38476480-f00e-4dd0-b379-fcac2d111354&language=en_IN#,pending,2025-12-24 12:13:45,2025-12-24 12:18:45,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=08638408-fe3f-4db7-94d9-0045c73f05f9&language=en_IN#,pending,2025-12-24 12:13:46,2025-12-24 12:18:46,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=38476480-f00e-4dd0-b379-fcac2d111354&language=en_IN#,done,,,2025-12-24 12:13:48,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=08638408-fe3f-4db7-94d9-0045c73f05f9&language=en_IN#,done,,,2025-12-24 12:13:49,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=68909792-d61f-4f33-a963-37b42f155d11&language=en_IN#,pending,2025-12-24 12:14:16,2025-12-24 12:19:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=68909792-d61f-4f33-a963-37b42f155d11&language=en_IN#,done,,,2025-12-24 12:14:18,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=92638b5e-d3e0-4107-97ce-95c19933be08&language=en_IN#,pending,2025-12-24 12:15:46,2025-12-24 12:20:46,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=92638b5e-d3e0-4107-97ce-95c19933be08&language=en_IN#,done,,,2025-12-24 12:15:49,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=9a11389f-f8b6-4115-81d0-a3cf6574096e&language=en_IN#,pending,2025-12-24 12:16:20,2025-12-24 12:21:20,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=9a11389f-f8b6-4115-81d0-a3cf6574096e&language=en_IN#,done,,,2025-12-24 12:16:22,,,Copied ✅,OWNER,6811664913
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=be926b1d-2089-4a6d-b1b1-ae02e12366e1&language=en_IN#,done,,,2025-12-24 12:16:41,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=6bc5630b-12bd-4b64-8cdb-aada54804917&language=en_IN#,pending,2025-12-24 12:19:22,2025-12-24 12:24:22,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=6bc5630b-12bd-4b64-8cdb-aada54804917&language=en_IN#,done,,,2025-12-24 12:19:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=457edca7-8fcf-47f9-a9cf-2f937e20a744&language=en_IN#,pending,2025-12-24 12:19:56,2025-12-24 12:24:56,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=457edca7-8fcf-47f9-a9cf-2f937e20a744&language=en_IN#,done,,,2025-12-24 12:20:00,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=0852de95-c551-4709-8df9-90c4af236f71&language=en_IN#,pending,2025-12-24 12:20:43,2025-12-24 12:25:43,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=d62552ab-cfce-4c29-b606-0176f9b7a934&language=en_IN#,pending,2025-12-24 12:20:52,2025-12-24 12:25:52,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Hy,7754493878,https://www.amazon.in/ap/cvf/request?arb=d62552ab-cfce-4c29-b606-0176f9b7a934&language=en_IN#,done,,,2025-12-24 12:20:56,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2dfcbff5-5de0-424b-b298-ddfe7b47e948&language=en_IN#,pending,2025-12-24 12:22:52,2025-12-24 12:27:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2dfcbff5-5de0-424b-b298-ddfe7b47e948&language=en_IN#,done,,,2025-12-24 12:22:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=241a15ad-7afb-4212-a863-32d559035d91&language=en_IN#,pending,2025-12-24 12:23:17,2025-12-24 12:28:17,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=241a15ad-7afb-4212-a863-32d559035d91&language=en_IN#,done,,,2025-12-24 12:23:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=0852de95-c551-4709-8df9-90c4af236f71&language=en_IN#,expired,,,,,2025-12-24 12:25:44,Timer expired → pool,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2868362a-4b94-4a14-962c-61408145104f&language=en_IN#,pending,2025-12-24 12:26:02,2025-12-24 12:31:02,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2868362a-4b94-4a14-962c-61408145104f&language=en_IN#,done,,,2025-12-24 12:26:04,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=3ecf5412-603c-4e23-a45f-1a4d6347a100&language=en_IN#,pending,2025-12-24 12:26:29,2025-12-24 12:31:29,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a7b55c18-8fc6-4e5d-a672-5998e1513b55&language=en_IN#,pending,2025-12-24 12:26:32,2025-12-24 12:31:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=3ecf5412-603c-4e23-a45f-1a4d6347a100&language=en_IN#,done,,,2025-12-24 12:26:34,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a7b55c18-8fc6-4e5d-a672-5998e1513b55&language=en_IN#,done,,,2025-12-24 12:26:36,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=134259a7-418c-4bf1-b68e-065312608e0b&language=en_IN#,pending,2025-12-24 12:26:52,2025-12-24 12:31:52,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=134259a7-418c-4bf1-b68e-065312608e0b&language=en_IN#,done,,,2025-12-24 12:26:55,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=3c0ce122-94b9-4ca2-9a32-5528d85aebc9&language=en_IN#,pending,2025-12-24 12:27:56,2025-12-24 12:32:56,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=3c0ce122-94b9-4ca2-9a32-5528d85aebc9&language=en_IN#,done,,,2025-12-24 12:27:59,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=54dab31c-5093-4601-918f-a554eae2b646&language=en_IN#,pending,2025-12-24 12:28:20,2025-12-24 12:33:20,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=d8c2ca60-536d-4a95-aed9-1c57e287e459&language=en_IN#,pending,2025-12-24 12:28:22,2025-12-24 12:33:22,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=d8c2ca60-536d-4a95-aed9-1c57e287e459&language=en_IN#,done,,,2025-12-24 12:28:33,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=007d858b-a340-4b57-891f-40ccef3a3e91&language=en_IN#,pending,2025-12-24 12:28:38,2025-12-24 12:33:38,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=007d858b-a340-4b57-891f-40ccef3a3e91&language=en_IN#,done,,,2025-12-24 12:28:41,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=54dab31c-5093-4601-918f-a554eae2b646&language=en_IN#,done,,,2025-12-24 12:30:26,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=27f9de85-69c2-4b8d-9776-8ba38996fb02&language=en_IN#,pending,2025-12-24 12:30:32,2025-12-24 12:35:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=f2c66955-a502-4827-929e-5f43bec2577a&language=en_IN#,pending,2025-12-24 12:30:41,2025-12-24 12:35:41,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=f2c66955-a502-4827-929e-5f43bec2577a&language=en_IN#,done,,,2025-12-24 12:30:44,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7297f1b4-e1f5-4e9e-9b73-93d74600ed67&language=en_IN#,pending,2025-12-24 12:31:47,2025-12-24 12:36:47,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7297f1b4-e1f5-4e9e-9b73-93d74600ed67&language=en_IN#,done,,,2025-12-24 12:31:52,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=e7890b43-6e48-46ee-b2d0-c976ec6b782d&language=en_IN#,pending,2025-12-24 12:33:05,2025-12-24 12:38:05,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=e7890b43-6e48-46ee-b2d0-c976ec6b782d&language=en_IN#,done,,,2025-12-24 12:33:08,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=27f9de85-69c2-4b8d-9776-8ba38996fb02&language=en_IN#,done,,,2025-12-24 12:33:23,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e3b4acdd-7018-4b99-9373-925cf63527ee&language=en_IN#,pending,2025-12-24 12:33:27,2025-12-24 12:38:27,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0852de95-c551-4709-8df9-90c4af236f71&language=en_IN#,pending,2025-12-24 12:35:40,2025-12-24 12:40:40,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0852de95-c551-4709-8df9-90c4af236f71&language=en_IN#,done,,,2025-12-24 12:35:43,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e3b4acdd-7018-4b99-9373-925cf63527ee&language=en_IN#,done,,,2025-12-24 12:35:54,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e956d3bb-a43d-4416-81e0-cbb5cc2c21e0&language=en_IN#,pending,2025-12-24 12:35:58,2025-12-24 12:40:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=39e58b99-ee70-468e-be49-3f4fe5f65f5e&language=en_IN#,pending,2025-12-24 12:36:29,2025-12-24 12:41:29,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=da2eb867-0a3f-4dd9-b35e-7ca08553854d&language=en_IN#,pending,2025-12-24 12:36:31,2025-12-24 12:41:31,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=39e58b99-ee70-468e-be49-3f4fe5f65f5e&language=en_IN#,done,,,2025-12-24 12:36:33,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=da2eb867-0a3f-4dd9-b35e-7ca08553854d&language=en_IN#,done,,,2025-12-24 12:36:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=7595b1ce-ac20-465d-99d6-2119725fa367&language=en_IN#,pending,2025-12-24 12:38:34,2025-12-24 12:43:34,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=7595b1ce-ac20-465d-99d6-2119725fa367&language=en_IN#,done,,,2025-12-24 12:38:37,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e956d3bb-a43d-4416-81e0-cbb5cc2c21e0&language=en_IN#,done,,,2025-12-24 12:38:41,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=2cf77dbb-4f33-432b-9079-51f9f33eeb00&language=en_IN#,pending,2025-12-24 12:38:44,2025-12-24 12:43:44,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=eb1b5a59-fc53-463b-a563-ea27ced46404&language=en_IN#,pending,2025-12-24 12:40:19,2025-12-24 12:45:19,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=eb1b5a59-fc53-463b-a563-ea27ced46404&language=en_IN#,done,,,2025-12-24 12:40:22,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=26e0ba37-c10f-4105-a7bc-fe7f77f7b4ab&language=en_IN#,pending,2025-12-24 12:42:37,2025-12-24 12:47:37,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=26e0ba37-c10f-4105-a7bc-fe7f77f7b4ab&language=en_IN#,done,,,2025-12-24 12:42:40,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=0e93ccf8-e47a-42fd-bbdc-f911b5d2ce1f&language=en_IN#,pending,2025-12-24 12:43:08,2025-12-24 12:48:08,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=0e93ccf8-e47a-42fd-bbdc-f911b5d2ce1f&language=en_IN#,done,,,2025-12-24 12:43:12,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=2cf77dbb-4f33-432b-9079-51f9f33eeb00&language=en_IN#,expired,,,,,2025-12-24 12:43:46,Timer expired → pool,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=3dfa05c7-c4c1-4555-8e52-ba7d27eebe83&language=en_IN#,pending,2025-12-24 12:44:30,2025-12-24 12:49:30,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=3dfa05c7-c4c1-4555-8e52-ba7d27eebe83&language=en_IN#,done,,,2025-12-24 12:44:34,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=5c6d68e6-8684-4a41-92bd-8b1e71344ab0&language=en_IN#,pending,2025-12-24 12:44:52,2025-12-24 12:49:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=5c6d68e6-8684-4a41-92bd-8b1e71344ab0&language=en_IN#,done,,,2025-12-24 12:44:55,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=13c4c29c-6076-448f-b698-ce40de7c173a&language=en_IN#,pending,2025-12-24 12:46:29,2025-12-24 12:51:29,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=13c4c29c-6076-448f-b698-ce40de7c173a&language=en_IN#,done,,,2025-12-24 12:46:34,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=6a25207e-7a15-4df6-bf17-438604f68138&language=en_IN#,pending,2025-12-24 12:46:36,2025-12-24 12:51:36,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=6a25207e-7a15-4df6-bf17-438604f68138&language=en_IN#,done,,,2025-12-24 12:46:39,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=a71f7c06-ff55-4c62-b811-000b73b66230&language=en_IN#,pending,2025-12-24 12:47:51,2025-12-24 12:52:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=a71f7c06-ff55-4c62-b811-000b73b66230&language=en_IN#,done,,,2025-12-24 12:47:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5d1fdcc8-5030-4dc1-a0c5-94cb130e8d93&language=en_IN#,pending,2025-12-24 12:48:23,2025-12-24 12:53:23,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5d1fdcc8-5030-4dc1-a0c5-94cb130e8d93&language=en_IN#,done,,,2025-12-24 12:48:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=db339c0d-c95c-4bdf-81aa-9f6b03a0e61c&language=en_IN#,pending,2025-12-24 12:48:30,2025-12-24 12:53:30,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=db339c0d-c95c-4bdf-81aa-9f6b03a0e61c&language=en_IN#,done,,,2025-12-24 12:48:33,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2cf77dbb-4f33-432b-9079-51f9f33eeb00&language=en_IN#,pending,2025-12-24 12:49:17,2025-12-24 12:54:17,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2cf77dbb-4f33-432b-9079-51f9f33eeb00&language=en_IN#,done,,,2025-12-24 12:49:21,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=c62ed567-c2ef-4a52-929f-843adf243641&language=en_IN#,pending,2025-12-24 12:49:49,2025-12-24 12:54:49,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=920b7ed0-0f2b-49d5-8149-5770d920f34d&language=en_IN#,pending,2025-12-24 12:49:51,2025-12-24 12:54:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=c62ed567-c2ef-4a52-929f-843adf243641&language=en_IN#,done,,,2025-12-24 12:49:52,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=920b7ed0-0f2b-49d5-8149-5770d920f34d&language=en_IN#,done,,,2025-12-24 12:49:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=5859f3b4-9b8e-4ab7-b66a-296a8235b962&language=en_IN#,pending,2025-12-24 12:50:02,2025-12-24 12:55:02,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=5859f3b4-9b8e-4ab7-b66a-296a8235b962&language=en_IN#,done,,,2025-12-24 12:50:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=bd22819f-8d7f-4d2f-ad01-41ac050004a9&language=en_IN#,pending,2025-12-24 12:50:10,2025-12-24 12:55:10,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=e4ba21d9-b296-4663-ad23-6f1dfa7e7e1c&language=en_IN#,pending,2025-12-24 12:50:16,2025-12-24 12:55:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=e4ba21d9-b296-4663-ad23-6f1dfa7e7e1c&language=en_IN#,done,,,2025-12-24 12:50:20,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=e24a99d6-d6b2-4cf5-a0f1-a7d01484566d&language=en_IN#,pending,2025-12-24 12:53:22,2025-12-24 12:58:22,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=e24a99d6-d6b2-4cf5-a0f1-a7d01484566d&language=en_IN#,done,,,2025-12-24 12:53:25,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=b91b3d03-f6d7-4d37-b6b8-e418420c5376&language=en_IN#,pending,2025-12-24 12:53:29,2025-12-24 12:58:29,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=b91b3d03-f6d7-4d37-b6b8-e418420c5376&language=en_IN#,done,,,2025-12-24 12:53:34,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=bd22819f-8d7f-4d2f-ad01-41ac050004a9&language=en_IN#,done,,,2025-12-24 12:53:43,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=c861aebf-72b2-4cba-9574-4867039e71b8&language=en_IN#,pending,2025-12-24 12:53:52,2025-12-24 12:58:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=c861aebf-72b2-4cba-9574-4867039e71b8&language=en_IN#,done,,,2025-12-24 12:53:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=b94411a4-c4a7-4c8e-89c3-3cee8071d1fe&language=en_IN#,pending,2025-12-24 12:54:01,2025-12-24 12:59:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=b94411a4-c4a7-4c8e-89c3-3cee8071d1fe&language=en_IN#,done,,,2025-12-24 12:54:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c44d5d01-4531-49b9-b0c0-f3d602ba9f15&language=en_IN#,pending,2025-12-24 12:57:24,2025-12-24 13:02:24,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=73b6fa9c-5791-4261-9db6-67ec54e96446&language=en_IN#,pending,2025-12-24 12:57:27,2025-12-24 13:02:27,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c44d5d01-4531-49b9-b0c0-f3d602ba9f15&language=en_IN#,done,,,2025-12-24 12:57:28,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=73b6fa9c-5791-4261-9db6-67ec54e96446&language=en_IN#,done,,,2025-12-24 12:57:31,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=040d7cda-d319-452b-afc2-7ec4d8d544b8&language=en_IN#,pending,2025-12-24 12:57:32,2025-12-24 13:02:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=040d7cda-d319-452b-afc2-7ec4d8d544b8&language=en_IN#,done,,,2025-12-24 12:57:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c22a92f6-bfe2-4926-8f4c-dd8187d08211&language=en_IN#,pending,2025-12-24 13:00:23,2025-12-24 13:05:23,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c22a92f6-bfe2-4926-8f4c-dd8187d08211&language=en_IN#,done,,,2025-12-24 13:00:27,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=30a7ddf3-c40f-4101-9a04-015302ff80cd&language=en_IN#,pending,2025-12-24 13:00:36,2025-12-24 13:05:36,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=30a7ddf3-c40f-4101-9a04-015302ff80cd&language=en_IN#,done,,,2025-12-24 13:00:39,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=f2168c74-8550-4c19-828b-1d01bad0cdf2&language=en_IN#,pending,2025-12-24 13:02:08,2025-12-24 13:07:08,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=9c9bf39c-baa7-4506-a0d3-4938c7e2cf49&language=en_IN#,pending,2025-12-24 13:03:31,2025-12-24 13:08:31,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ed63550f-3156-4c7e-8885-42eaf97677ce&language=en_IN#,pending,2025-12-24 13:03:35,2025-12-24 13:08:35,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=9c9bf39c-baa7-4506-a0d3-4938c7e2cf49&language=en_IN#,done,,,2025-12-24 13:03:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ed63550f-3156-4c7e-8885-42eaf97677ce&language=en_IN#,done,,,2025-12-24 13:03:39,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=bca7238c-151a-4c02-844f-0570f7d95265&language=en_IN#,pending,2025-12-24 13:04:10,2025-12-24 13:09:10,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=bca7238c-151a-4c02-844f-0570f7d95265&language=en_IN#,done,,,2025-12-24 13:04:13,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=f2168c74-8550-4c19-828b-1d01bad0cdf2&language=en_IN#,done,,,2025-12-24 13:05:27,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=6a2498bf-c128-46b2-a488-4b5c00eff25a&language=en_IN#,pending,2025-12-24 13:07:03,2025-12-24 13:12:03,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=6a2498bf-c128-46b2-a488-4b5c00eff25a&language=en_IN#,done,,,2025-12-24 13:07:07,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=01b3923b-5e24-473e-a125-965513c3a463&language=en_IN#,pending,2025-12-24 13:08:16,2025-12-24 13:13:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=01b3923b-5e24-473e-a125-965513c3a463&language=en_IN#,done,,,2025-12-24 13:08:19,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=71c2fa4b-52e3-4a14-8dad-51cc74165702&language=en_IN#,pending,2025-12-24 13:08:49,2025-12-24 13:13:49,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=71c2fa4b-52e3-4a14-8dad-51cc74165702&language=en_IN#,done,,,2025-12-24 13:08:52,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=e0a49760-1b45-46c9-86e8-c6225c9bf1a1&language=en_IN#,pending,2025-12-24 13:10:42,2025-12-24 13:15:42,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=e0a49760-1b45-46c9-86e8-c6225c9bf1a1&language=en_IN#,done,,,2025-12-24 13:10:49,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ef925ddd-27fc-435a-b94a-798db60d3389&language=en_IN#,pending,2025-12-24 13:12:38,2025-12-24 13:17:38,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ef925ddd-27fc-435a-b94a-798db60d3389&language=en_IN#,done,,,2025-12-24 13:12:41,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=5391f3ff-a12e-4dfc-bcf9-986261ac5c98&language=en_IN#,pending,2025-12-24 13:13:55,2025-12-24 13:18:55,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=5391f3ff-a12e-4dfc-bcf9-986261ac5c98&language=en_IN#,done,,,2025-12-24 13:14:00,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=c4a770f6-d830-4cd9-be45-3b14afe82271&language=en_IN#,pending,2025-12-24 13:16:19,2025-12-24 13:21:19,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=c4a770f6-d830-4cd9-be45-3b14afe82271&language=en_IN#,done,,,2025-12-24 13:16:21,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=61f1fc5e-91f9-4f93-8ff4-deda8c224e1d&language=en_IN#,pending,2025-12-24 13:16:53,2025-12-24 13:21:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=61f1fc5e-91f9-4f93-8ff4-deda8c224e1d&language=en_IN#,done,,,2025-12-24 13:17:37,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=42ceaf15-6339-43d9-a6ad-6bb3a48d1927&language=en_IN#,pending,2025-12-24 13:17:45,2025-12-24 13:22:45,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ee4aa598-839f-4e75-9664-65dd388b2bce&language=en_IN#,pending,2025-12-24 13:17:50,2025-12-24 13:22:50,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=42ceaf15-6339-43d9-a6ad-6bb3a48d1927&language=en_IN#,done,,,2025-12-24 13:17:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ee4aa598-839f-4e75-9664-65dd388b2bce&language=en_IN#,done,,,2025-12-24 13:17:55,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=72cedd22-b0ff-48ca-833b-eaf7f231785e&language=en_IN#,pending,2025-12-24 13:20:22,2025-12-24 13:25:22,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=72cedd22-b0ff-48ca-833b-eaf7f231785e&language=en_IN#,done,,,2025-12-24 13:20:24,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de99c6db-aa01-49d8-a4b2-318347f4eae6&language=en_IN#,pending,2025-12-24 13:20:28,2025-12-24 13:25:28,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de99c6db-aa01-49d8-a4b2-318347f4eae6&language=en_IN#,done,,,2025-12-24 13:20:30,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=272005c8-1ddd-4865-81cf-a13fe87bf085&language=en_IN#,pending,2025-12-24 13:21:39,2025-12-24 13:26:39,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=bca5e33d-28f1-4fbd-9646-800ff6313696&language=en_IN#,pending,2025-12-24 13:21:42,2025-12-24 13:26:42,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=272005c8-1ddd-4865-81cf-a13fe87bf085&language=en_IN#,done,,,2025-12-24 13:21:44,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=bca5e33d-28f1-4fbd-9646-800ff6313696&language=en_IN#,done,,,2025-12-24 13:21:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=dbe1ad29-10e2-4fde-a3b7-b37a28f86776&language=en_IN#,pending,2025-12-24 13:21:51,2025-12-24 13:26:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d06d26ba-72ad-45e1-870b-9f68b8aec3a0&language=en_IN#,pending,2025-12-24 13:23:36,2025-12-24 13:28:36,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=4ba6e728-510b-4d60-bc7b-6fcc0a74c6bd&language=en_IN#,pending,2025-12-24 13:24:00,2025-12-24 13:29:00,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=eac3537d-dd38-43bc-8c29-d7fa2ae7cc60&language=en_IN#,pending,2025-12-24 13:24:01,2025-12-24 13:29:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=eac3537d-dd38-43bc-8c29-d7fa2ae7cc60&language=en_IN#,done,,,2025-12-24 13:24:03,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=4ba6e728-510b-4d60-bc7b-6fcc0a74c6bd&language=en_IN#,done,,,2025-12-24 13:24:05,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d06d26ba-72ad-45e1-870b-9f68b8aec3a0&language=en_IN#,done,,,2025-12-24 13:25:33,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=8d4a7740-b706-4d82-9cf0-388a986b00f6&language=en_IN#,pending,2025-12-24 13:25:45,2025-12-24 13:30:45,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=8d4a7740-b706-4d82-9cf0-388a986b00f6&language=en_IN#,done,,,2025-12-24 13:25:47,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=dbe1ad29-10e2-4fde-a3b7-b37a28f86776&language=en_IN#,expired,,,,,2025-12-24 13:26:52,Timer expired → pool,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=42ed03c6-a229-4caa-8c95-5a2dc5b8a0f3&language=en_IN#,pending,2025-12-24 13:27:11,2025-12-24 13:32:11,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=42ed03c6-a229-4caa-8c95-5a2dc5b8a0f3&language=en_IN#,done,,,2025-12-24 13:27:14,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=69d545af-aa1e-411a-823f-95f410ef6333&language=en_IN#,pending,2025-12-24 13:27:17,2025-12-24 13:32:17,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=69d545af-aa1e-411a-823f-95f410ef6333&language=en_IN#,done,,,2025-12-24 13:27:19,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=909f12ed-90c1-4d98-b34d-cfd99a212642&language=en_IN#,pending,2025-12-24 13:27:40,2025-12-24 13:32:40,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=909f12ed-90c1-4d98-b34d-cfd99a212642&language=en_IN#,done,,,2025-12-24 13:27:44,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=65a06925-6289-4cb3-a2d1-bc29259d5261&language=en_IN#,pending,2025-12-24 13:29:04,2025-12-24 13:34:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=65a06925-6289-4cb3-a2d1-bc29259d5261&language=en_IN#,done,,,2025-12-24 13:29:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=34a30cef-ec37-4274-a742-cba0a3320fd3&language=en_IN#,pending,2025-12-24 13:29:43,2025-12-24 13:34:43,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=43425215-813f-46af-8087-eab7d3f738bf&language=en_IN#,pending,2025-12-24 13:30:04,2025-12-24 13:35:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=43425215-813f-46af-8087-eab7d3f738bf&language=en_IN#,done,,,2025-12-24 13:30:36,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=9ddf66d1-7db8-4636-8727-365d411dc12d&language=en_IN#,pending,2025-12-24 13:30:41,2025-12-24 13:35:41,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=9ddf66d1-7db8-4636-8727-365d411dc12d&language=en_IN#,done,,,2025-12-24 13:30:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=11c0334d-c757-4252-b5a6-6cd78408501e&language=en_IN#,pending,2025-12-24 13:31:28,2025-12-24 13:36:28,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=11c0334d-c757-4252-b5a6-6cd78408501e&language=en_IN#,done,,,2025-12-24 13:31:31,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=34a30cef-ec37-4274-a742-cba0a3320fd3&language=en_IN#,done,,,2025-12-24 13:32:02,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8ddd4121-33d4-4e0f-8960-30641e7fffc4&language=en_IN#,pending,2025-12-24 13:32:06,2025-12-24 13:37:06,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8ddd4121-33d4-4e0f-8960-30641e7fffc4&language=en_IN#,done,,,2025-12-24 13:32:11,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=b8e43a16-4f82-4b08-9b9d-98d0e0dd0bcc&language=en_IN#,pending,2025-12-24 13:32:36,2025-12-24 13:37:36,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=b8e43a16-4f82-4b08-9b9d-98d0e0dd0bcc&language=en_IN#,done,,,2025-12-24 13:32:38,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cf0b8e8d-f0d9-4d70-a672-195894556287&language=en_IN#,pending,2025-12-24 13:32:45,2025-12-24 13:37:45,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=cf0b8e8d-f0d9-4d70-a672-195894556287&language=en_IN#,done,,,2025-12-24 13:33:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ab8cf69a-b01e-4378-8e20-48721692eb5b&language=en_IN#,pending,2025-12-24 13:33:58,2025-12-24 13:38:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ab8cf69a-b01e-4378-8e20-48721692eb5b&language=en_IN#,done,,,2025-12-24 13:34:03,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=dbe1ad29-10e2-4fde-a3b7-b37a28f86776&language=en_IN#,pending,2025-12-24 13:34:14,2025-12-24 13:39:14,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=dbe1ad29-10e2-4fde-a3b7-b37a28f86776&language=en_IN#,done,,,2025-12-24 13:34:19,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c1b9f8cb-f2ae-49f1-87fe-a5140f237f83&language=en_IN#,pending,2025-12-24 15:29:47,2025-12-24 15:34:47,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c1b9f8cb-f2ae-49f1-87fe-a5140f237f83&language=en_IN#,done,,,2025-12-24 15:29:50,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=3180c512-1327-474e-a6f5-4afb51773b59&language=en_IN#,pending,2025-12-24 15:30:53,2025-12-24 15:35:53,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=3180c512-1327-474e-a6f5-4afb51773b59&language=en_IN#,done,,,2025-12-24 15:30:57,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=829ff667-7d71-4a82-8dec-72d8bc610107&language=en_IN#,pending,2025-12-24 15:33:22,2025-12-24 15:38:22,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=829ff667-7d71-4a82-8dec-72d8bc610107&language=en_IN#,done,,,2025-12-24 15:33:25,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d641853f-7622-4d47-961b-50f7ef2c5841&language=en_IN#,pending,2025-12-24 15:33:58,2025-12-24 15:38:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d641853f-7622-4d47-961b-50f7ef2c5841&language=en_IN#,done,,,2025-12-24 15:34:03,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7584a7e6-6c91-4199-ba62-be0e94a5feb6&language=en_IN#,pending,2025-12-24 15:37:32,2025-12-24 15:42:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7584a7e6-6c91-4199-ba62-be0e94a5feb6&language=en_IN#,done,,,2025-12-24 15:37:35,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=729558c1-50b7-4a39-9c22-18e4dba2fa78&language=en_IN#,pending,2025-12-24 15:39:33,2025-12-24 15:44:33,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=729558c1-50b7-4a39-9c22-18e4dba2fa78&language=en_IN#,done,,,2025-12-24 15:39:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0b05fc0e-716f-4007-98e8-d562a1cd02bc&language=en_IN#,pending,2025-12-24 15:40:24,2025-12-24 15:45:24,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0b05fc0e-716f-4007-98e8-d562a1cd02bc&language=en_IN#,done,,,2025-12-24 15:40:28,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=628c7a5b-fc2a-4b9e-8e67-9ff415c3b141&language=en_IN#,pending,2025-12-24 15:40:32,2025-12-24 15:45:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=628c7a5b-fc2a-4b9e-8e67-9ff415c3b141&language=en_IN#,done,,,2025-12-24 15:40:35,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=fe089037-0f48-45c1-ab74-4eb0449192be&language=en_IN#,pending,2025-12-24 15:43:19,2025-12-24 15:48:19,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=fe089037-0f48-45c1-ab74-4eb0449192be&language=en_IN#,done,,,2025-12-24 15:43:23,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ec147a1e-6cbb-4f8f-a58b-a13cb7785c95&language=en_IN#,pending,2025-12-24 15:44:13,2025-12-24 15:49:13,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ec147a1e-6cbb-4f8f-a58b-a13cb7785c95&language=en_IN#,done,,,2025-12-24 15:44:16,,,Copied ✅,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=dd600cc1-a715-4e51-be52-dea86b25c7af&language=en_IN#,pending,2025-12-24 15:45:58,2025-12-24 15:50:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=dd600cc1-a715-4e51-be52-dea86b25c7af&language=en_IN#,done,,,2025-12-24 15:46:01,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=0d4ae794-a789-46c7-b142-42281c0662a6&language=en_IN#,pending,2025-12-24 15:50:26,2025-12-24 15:55:26,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=0d4ae794-a789-46c7-b142-42281c0662a6&language=en_IN#,done,,,2025-12-24 15:50:29,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a999d63d-fcbc-4fa7-a7d7-e5f7011b450d&language=en_IN#,pending,2025-12-24 15:50:52,2025-12-24 15:55:52,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a999d63d-fcbc-4fa7-a7d7-e5f7011b450d&language=en_IN#,done,,,2025-12-24 15:50:55,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=554b3f87-e9d5-4b32-9859-e6cf82584896&language=en_IN#,pending,2025-12-24 15:51:13,2025-12-24 15:56:13,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=554b3f87-e9d5-4b32-9859-e6cf82584896&language=en_IN#,done,,,2025-12-24 15:51:16,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c7befc34-e4eb-4724-8b68-1c0cd486e049&language=en_IN#,pending,2025-12-24 15:54:30,2025-12-24 15:59:30,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c7befc34-e4eb-4724-8b68-1c0cd486e049&language=en_IN#,done,,,2025-12-24 15:54:33,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=4208560d-8be7-473b-b456-a83b3a53d6a5&language=en_IN#,pending,2025-12-24 15:54:58,2025-12-24 15:59:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=4208560d-8be7-473b-b456-a83b3a53d6a5&language=en_IN#,done,,,2025-12-24 15:55:01,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=3a89e85f-a93e-4347-9806-6deb44fd0854&language=en_IN#,pending,2025-12-24 15:56:02,2025-12-24 16:01:02,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=3a89e85f-a93e-4347-9806-6deb44fd0854&language=en_IN#,done,,,2025-12-24 15:56:05,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=6b1fa952-b906-4043-9e44-82054e245ded&language=en_IN#,pending,2025-12-24 15:56:17,2025-12-24 16:01:17,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=6b1fa952-b906-4043-9e44-82054e245ded&language=en_IN#,done,,,2025-12-24 15:56:20,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a14874e8-7468-48f2-8c19-a29a2bc0266b&language=en_IN#,pending,2025-12-24 15:56:33,2025-12-24 16:01:33,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d955f99b-8167-40d7-b392-a988042834fb&language=en_IN#,pending,2025-12-24 15:56:35,2025-12-24 16:01:35,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=a14874e8-7468-48f2-8c19-a29a2bc0266b&language=en_IN#,done,,,2025-12-24 15:56:37,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d955f99b-8167-40d7-b392-a988042834fb&language=en_IN#,done,,,2025-12-24 15:56:39,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c5cc7893-1374-41ca-b3af-1a335caa289b&language=en_IN#,pending,2025-12-24 15:56:59,2025-12-24 16:01:59,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=c5cc7893-1374-41ca-b3af-1a335caa289b&language=en_IN#,done,,,2025-12-24 15:57:02,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=6dbc28d0-9ca0-4438-bf83-3a8966650367&language=en_IN#,pending,2025-12-24 15:58:12,2025-12-24 16:03:12,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=6dbc28d0-9ca0-4438-bf83-3a8966650367&language=en_IN#,done,,,2025-12-24 15:58:22,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=3b1266ae-292c-40bc-9317-ae8631e61d7f&language=en_IN#,pending,2025-12-24 16:01:09,2025-12-24 16:06:09,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=3b1266ae-292c-40bc-9317-ae8631e61d7f&language=en_IN#,done,,,2025-12-24 16:01:13,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=2222c561-ba88-4b9e-9f69-285b4ad85ab4&language=en_IN#,pending,2025-12-24 16:01:59,2025-12-24 16:06:59,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=2222c561-ba88-4b9e-9f69-285b4ad85ab4&language=en_IN#,done,,,2025-12-24 16:02:02,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=3656cbe1-2658-4e1e-8d6d-9fa9d0529907&language=en_IN#,pending,2025-12-24 16:02:17,2025-12-24 16:07:17,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=3656cbe1-2658-4e1e-8d6d-9fa9d0529907&language=en_IN#,done,,,2025-12-24 16:02:20,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=5572626c-13c3-49fa-a552-e51a057526d2&language=en_IN#,pending,2025-12-24 16:02:40,2025-12-24 16:07:40,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=5572626c-13c3-49fa-a552-e51a057526d2&language=en_IN#,done,,,2025-12-24 16:02:43,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=795f63db-23ed-411b-95d4-7bba7dc8fb81&language=en_IN#,pending,2025-12-24 16:03:01,2025-12-24 16:08:01,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=795f63db-23ed-411b-95d4-7bba7dc8fb81&language=en_IN#,done,,,2025-12-24 16:03:13,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=a10d4f35-5b40-4ca2-8367-046df311d025&language=en_IN#,pending,2025-12-24 16:04:49,2025-12-24 16:09:49,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=a10d4f35-5b40-4ca2-8367-046df311d025&language=en_IN#,done,,,2025-12-24 16:04:56,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a40d9add-b3bb-4486-83e6-9ae02479a8ad&language=en_IN#,pending,2025-12-24 16:07:14,2025-12-24 16:12:14,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a40d9add-b3bb-4486-83e6-9ae02479a8ad&language=en_IN#,done,,,2025-12-24 16:07:18,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1888b83c-1c1d-42c8-aac5-3c8c4d4d7a01&language=en_IN#,pending,2025-12-24 16:08:39,2025-12-24 16:13:39,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1888b83c-1c1d-42c8-aac5-3c8c4d4d7a01&language=en_IN#,done,,,2025-12-24 16:08:45,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=7bbfb400-9abd-4043-ac80-eba3697f6756&language=en_IN#,pending,2025-12-24 16:08:50,2025-12-24 16:13:50,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=7bbfb400-9abd-4043-ac80-eba3697f6756&language=en_IN#,done,,,2025-12-24 16:08:54,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=856a4708-4155-45d2-8308-5a49f98cb517&language=en_IN#,pending,2025-12-24 16:09:32,2025-12-24 16:14:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=856a4708-4155-45d2-8308-5a49f98cb517&language=en_IN#,done,,,2025-12-24 16:09:35,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8b0f5dcc-afbb-4b7f-be91-5fce059ee0b7&language=en_IN#,pending,2025-12-24 16:09:54,2025-12-24 16:14:54,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8b0f5dcc-afbb-4b7f-be91-5fce059ee0b7&language=en_IN#,done,,,2025-12-24 16:09:57,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=10023395-f797-48bf-ac04-79f1bb689f34&language=en_IN#,pending,2025-12-24 16:10:56,2025-12-24 16:15:56,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=10023395-f797-48bf-ac04-79f1bb689f34&language=en_IN#,done,,,2025-12-24 16:10:59,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=17cd1719-3da0-4e36-8f20-d7f88d64a19a&language=en_IN#,pending,2025-12-24 16:12:59,2025-12-24 16:17:59,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=17cd1719-3da0-4e36-8f20-d7f88d64a19a&language=en_IN#,done,,,2025-12-24 16:13:02,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=1fe2c733-ac4f-4329-8289-8c0787f4cadd&language=en_IN#,pending,2025-12-24 16:13:25,2025-12-24 16:18:25,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Shivam,1925262974,https://www.amazon.in/ap/cvf/request?arb=1fe2c733-ac4f-4329-8289-8c0787f4cadd&language=en_IN#,done,,,2025-12-24 16:13:28,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=082ac523-7a79-4947-9b7e-0c7a4a5b65c0&language=en_IN#,pending,2025-12-24 16:15:03,2025-12-24 16:20:03,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=082ac523-7a79-4947-9b7e-0c7a4a5b65c0&language=en_IN#,done,,,2025-12-24 16:15:07,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8924d6f1-8ed6-4031-ad6e-ac8bda377c20&language=en_IN#,pending,2025-12-24 16:17:03,2025-12-24 16:22:03,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8924d6f1-8ed6-4031-ad6e-ac8bda377c20&language=en_IN#,done,,,2025-12-24 16:17:06,,,Copied ✅,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=025c29ee-0dce-49bc-ba67-446dcc6f81f7&language=en_IN#,pending,2025-12-24 16:18:56,2025-12-24 16:23:56,,,,Assigned,OWNER,6811664913
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=025c29ee-0dce-49bc-ba67-446dcc6f81f7&language=en_IN#,done,,,2025-12-24 16:18:59,,,Copied ✅,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=f8dc1206-db49-4343-a26e-f69d8b159509&language=en_IN#,pending,2025-12-24 16:19:01,2025-12-24 16:24:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=f8dc1206-db49-4343-a26e-f69d8b159509&language=en_IN#,done,,,2025-12-24 16:19:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=36e9bb4a-77f3-4ef6-8f0b-648ee6279f65&language=en_IN#,pending,2025-12-24 16:19:31,2025-12-24 16:24:31,,,,Assigned,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=36e9bb4a-77f3-4ef6-8f0b-648ee6279f65&language=en_IN#,done,,,2025-12-24 16:19:34,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=6b78a6b0-bdee-4a52-8e78-90389721d8fa&language=en_IN#,pending,2025-12-24 16:19:52,2025-12-24 16:24:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=6b78a6b0-bdee-4a52-8e78-90389721d8fa&language=en_IN#,done,,,2025-12-24 16:20:00,,,Copied ✅,OWNER,6811664913
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=ca8f2a4f-71f0-477d-bd5c-37bc40650169&language=en_IN#,pending,2025-12-24 16:22:54,2025-12-24 16:27:54,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=ca8f2a4f-71f0-477d-bd5c-37bc40650169&language=en_IN#,done,,,2025-12-24 16:22:58,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=833c293f-5a63-45bc-b123-3ee21d3ddac3&language=en_IN#,pending,2025-12-24 16:24:10,2025-12-24 16:29:10,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=833c293f-5a63-45bc-b123-3ee21d3ddac3&language=en_IN#,done,,,2025-12-24 16:24:13,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=59cee2bd-8928-4be6-a18a-50b4c4fcd58d&language=en_IN#,pending,2025-12-24 16:24:39,2025-12-24 16:29:39,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=59cee2bd-8928-4be6-a18a-50b4c4fcd58d&language=en_IN#,done,,,2025-12-24 16:24:42,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=0d75f889-0fcb-40d6-a78e-65cc5f6a1a7f&language=en_IN#,pending,2025-12-24 16:26:13,2025-12-24 16:31:13,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=0d75f889-0fcb-40d6-a78e-65cc5f6a1a7f&language=en_IN#,done,,,2025-12-24 16:26:16,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=1cefb8c1-6bf8-48f5-9b60-8c8cd4016859&language=en_IN#,pending,2025-12-24 16:28:33,2025-12-24 16:33:33,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=1cefb8c1-6bf8-48f5-9b60-8c8cd4016859&language=en_IN#,done,,,2025-12-24 16:28:35,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=56579968-b064-46d3-8bb0-ef3d2d140d57&language=en_IN#,pending,2025-12-24 16:29:36,2025-12-24 16:34:36,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=56579968-b064-46d3-8bb0-ef3d2d140d57&language=en_IN#,done,,,2025-12-24 16:29:39,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=3a46d5e8-4281-4333-8c7a-bb7ec903edd4&language=en_IN#,pending,2025-12-24 16:32:04,2025-12-24 16:37:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=3a46d5e8-4281-4333-8c7a-bb7ec903edd4&language=en_IN#,done,,,2025-12-24 16:32:07,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=f63c6087-21c4-4f9b-9de9-98106344b1c3&language=en_IN#,pending,2025-12-24 16:32:50,2025-12-24 16:37:50,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=f63c6087-21c4-4f9b-9de9-98106344b1c3&language=en_IN#,done,,,2025-12-24 16:32:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4d75cdfa-e47f-472d-97ab-77f6cebf9f0f&language=en_IN#,pending,2025-12-24 16:33:27,2025-12-24 16:38:27,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4d75cdfa-e47f-472d-97ab-77f6cebf9f0f&language=en_IN#,done,,,2025-12-24 16:33:30,,,Copied ✅,OWNER,6811664913
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=a810c450-64dd-43f6-bd79-27e79cbf363e&language=en_IN#,pending,2025-12-24 16:33:53,2025-12-24 16:38:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=a810c450-64dd-43f6-bd79-27e79cbf363e&language=en_IN#,done,,,2025-12-24 16:33:58,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=47990534-88b8-4d99-a879-059b28972cfd&language=en_IN#,pending,2025-12-24 16:35:49,2025-12-24 16:40:49,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=47990534-88b8-4d99-a879-059b28972cfd&language=en_IN#,done,,,2025-12-24 16:35:52,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2617ffd1-5988-44bd-a3e7-b64dbb3be3fe&language=en_IN#,pending,2025-12-24 16:36:51,2025-12-24 16:41:51,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2617ffd1-5988-44bd-a3e7-b64dbb3be3fe&language=en_IN#,done,,,2025-12-24 16:36:56,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=3aecec0e-2bf9-4132-a985-50014799285f&language=en_IN#,pending,2025-12-24 16:37:03,2025-12-24 16:42:03,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5484f828-853f-423f-90f1-379298288836&language=en_IN#,pending,2025-12-24 16:37:08,2025-12-24 16:42:08,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=3aecec0e-2bf9-4132-a985-50014799285f&language=en_IN#,done,,,2025-12-24 16:37:10,,,Copied ✅,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5484f828-853f-423f-90f1-379298288836&language=en_IN#,done,,,2025-12-24 16:37:12,,,Copied ✅,OWNER,6811664913
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=52781dba-53ee-42fe-bb6a-a543c8263d7a&language=en_IN#,pending,2025-12-24 16:37:36,2025-12-24 16:42:36,,,,Assigned,OWNER,6811664913
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=52781dba-53ee-42fe-bb6a-a543c8263d7a&language=en_IN#,done,,,2025-12-24 16:37:41,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d18a0ff7-2e01-45e9-b444-0679af9813d3&language=en_IN#,pending,2025-12-24 16:38:53,2025-12-24 16:43:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d18a0ff7-2e01-45e9-b444-0679af9813d3&language=en_IN#,done,,,2025-12-24 16:38:56,,,Copied ✅,OWNER,6811664913
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=2ee72bdd-7ca1-447b-a182-405562241691&language=en_IN#,pending,2025-12-24 16:39:32,2025-12-24 16:44:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de050355-6647-41d8-8f44-a33b6e30a83a&language=en_IN#,pending,2025-12-24 16:39:34,2025-12-24 16:44:34,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de050355-6647-41d8-8f44-a33b6e30a83a&language=en_IN#,done,,,2025-12-24 16:39:39,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=3dd605f0-f345-40ce-a112-059331ad60af&language=en_IN#,pending,2025-12-24 16:41:47,2025-12-24 16:46:47,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=3dd605f0-f345-40ce-a112-059331ad60af&language=en_IN#,done,,,2025-12-24 16:41:51,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=737bfc0e-1677-4286-b8e8-ab29e8bf42ef&language=en_IN#,pending,2025-12-24 16:41:53,2025-12-24 16:46:53,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=737bfc0e-1677-4286-b8e8-ab29e8bf42ef&language=en_IN#,done,,,2025-12-24 16:41:56,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=2ee72bdd-7ca1-447b-a182-405562241691&language=en_IN#,done,,,2025-12-24 16:42:04,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d09d12e6-b62f-46cf-aa63-b4982d98d3bc&language=en_IN#,pending,2025-12-24 16:42:44,2025-12-24 16:47:44,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d09d12e6-b62f-46cf-aa63-b4982d98d3bc&language=en_IN#,done,,,2025-12-24 16:42:48,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=528fa2fa-b902-4a1b-8ac4-0ea15246b5cb&language=en_IN#,pending,2025-12-24 16:43:40,2025-12-24 16:48:40,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=528fa2fa-b902-4a1b-8ac4-0ea15246b5cb&language=en_IN#,done,,,2025-12-24 16:43:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=1471ac79-9c9e-4334-bb0f-5726ac6a69db&language=en_IN#,pending,2025-12-24 16:45:04,2025-12-24 16:50:04,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=1471ac79-9c9e-4334-bb0f-5726ac6a69db&language=en_IN#,done,,,2025-12-24 16:45:07,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1bcbfa30-6b07-46dd-9d7d-0deb704db239&language=en_IN#,pending,2025-12-24 16:45:18,2025-12-24 16:50:18,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=1bcbfa30-6b07-46dd-9d7d-0deb704db239&language=en_IN#,done,,,2025-12-24 16:45:23,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=024f3ab0-8c83-42a5-ac3a-1bcb49dd1e7a&language=en_IN#,pending,2025-12-24 16:45:48,2025-12-24 16:50:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7ddb3430-a066-4f69-bde3-ab0a9814a839&language=en_IN#,pending,2025-12-24 16:45:53,2025-12-24 16:50:53,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=7ddb3430-a066-4f69-bde3-ab0a9814a839&language=en_IN#,done,,,2025-12-24 16:46:04,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c49567a2-0fc2-4311-84b2-6cb9d087ab14&language=en_IN#,pending,2025-12-24 16:46:06,2025-12-24 16:51:06,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c49567a2-0fc2-4311-84b2-6cb9d087ab14&language=en_IN#,done,,,2025-12-24 16:46:09,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=399ef6c0-fa88-4690-8edf-5f09e207d1e0&language=en_IN#,pending,2025-12-24 16:47:03,2025-12-24 16:52:03,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=399ef6c0-fa88-4690-8edf-5f09e207d1e0&language=en_IN#,done,,,2025-12-24 16:47:06,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=35246638-0dc1-47dc-b8ad-71d888f39434&language=en_IN#,pending,2025-12-24 16:47:43,2025-12-24 16:52:43,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=35246638-0dc1-47dc-b8ad-71d888f39434&language=en_IN#,done,,,2025-12-24 16:47:47,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ca4c4bd6-08a7-4df6-946e-d4121e5ecf3f&language=en_IN#,pending,2025-12-24 16:48:15,2025-12-24 16:53:15,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=ca4c4bd6-08a7-4df6-946e-d4121e5ecf3f&language=en_IN#,done,,,2025-12-24 16:48:20,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=024f3ab0-8c83-42a5-ac3a-1bcb49dd1e7a&language=en_IN#,done,,,2025-12-24 16:48:47,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=df5c7f18-cb68-47a8-8683-3cf095f6ff19&language=en_IN#,pending,2025-12-24 16:48:55,2025-12-24 16:53:55,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=df5c7f18-cb68-47a8-8683-3cf095f6ff19&language=en_IN#,done,,,2025-12-24 16:48:58,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=a975a7fa-fdf7-44f8-a3e6-8558ae921538&language=en_IN#,pending,2025-12-24 16:51:02,2025-12-24 16:56:02,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=d80b3267-5937-431e-b499-597ba010464c&language=en_IN#,pending,2025-12-24 16:51:04,2025-12-24 16:56:04,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=d80b3267-5937-431e-b499-597ba010464c&language=en_IN#,done,,,2025-12-24 16:51:08,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5350ccee-d08b-407b-a039-f38677fcfee0&language=en_IN#,pending,2025-12-24 16:51:24,2025-12-24 16:56:24,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5350ccee-d08b-407b-a039-f38677fcfee0&language=en_IN#,done,,,2025-12-24 16:51:27,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c503bf2a-1453-4149-aa83-f2526ccfef22&language=en_IN#,pending,2025-12-24 16:51:34,2025-12-24 16:56:34,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c503bf2a-1453-4149-aa83-f2526ccfef22&language=en_IN#,done,,,2025-12-24 16:51:38,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=b3abbd4b-9af9-4ff7-bc62-caf3e7148bdb&language=en_IN#,pending,2025-12-24 16:52:19,2025-12-24 16:57:19,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=b3abbd4b-9af9-4ff7-bc62-caf3e7148bdb&language=en_IN#,done,,,2025-12-24 16:52:24,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=730a2554-9565-439a-9910-56c97efdea92&language=en_IN#,pending,2025-12-24 16:53:42,2025-12-24 16:58:42,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Aakash,7984315336,https://www.amazon.in/ap/cvf/request?arb=730a2554-9565-439a-9910-56c97efdea92&language=en_IN#,done,,,2025-12-24 16:53:45,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=a975a7fa-fdf7-44f8-a3e6-8558ae921538&language=en_IN#,done,,,2025-12-24 16:53:57,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=8f2395d0-5f9a-4d01-8a84-8dba5ac70efb&language=en_IN#,pending,2025-12-24 16:54:01,2025-12-24 16:59:01,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Payal,6637213980,https://www.amazon.in/ap/cvf/request?arb=8f2395d0-5f9a-4d01-8a84-8dba5ac70efb&language=en_IN#,done,,,2025-12-24 16:54:04,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=ce791970-f728-4f4c-8de2-104020b0a1e1&language=en_IN#,pending,2025-12-24 16:54:48,2025-12-24 16:59:48,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,POOJA,7933459177,https://www.amazon.in/ap/cvf/request?arb=ce791970-f728-4f4c-8de2-104020b0a1e1&language=en_IN#,done,,,2025-12-24 16:54:52,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=eef93841-6753-43ec-9667-94a8b2c23f4c&language=en_IN#,pending,2025-12-24 16:56:54,2025-12-24 17:01:54,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ef8e9563-ae1a-4334-8932-d0d6e0c64d1b&language=en_IN#,pending,2025-12-24 16:57:08,2025-12-24 17:02:08,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ef8e9563-ae1a-4334-8932-d0d6e0c64d1b&language=en_IN#,done,,,2025-12-24 16:57:12,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=4bc813a1-df2b-4f8f-ab4c-e7a2812e1d68&language=en_IN#,pending,2025-12-24 16:59:20,2025-12-24 17:04:20,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=4bc813a1-df2b-4f8f-ab4c-e7a2812e1d68&language=en_IN#,done,,,2025-12-24 16:59:25,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=eef93841-6753-43ec-9667-94a8b2c23f4c&language=en_IN#,done,,,2025-12-24 16:59:41,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=293898b3-68cc-4c23-b86b-2e6acc71e5dc&language=en_IN#,pending,2025-12-24 17:00:06,2025-12-24 17:05:06,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=293898b3-68cc-4c23-b86b-2e6acc71e5dc&language=en_IN#,done,,,2025-12-24 17:00:09,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2810333c-f27f-4551-9873-2855410be859&language=en_IN#,pending,2025-12-24 17:00:58,2025-12-24 17:05:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=2810333c-f27f-4551-9873-2855410be859&language=en_IN#,done,,,2025-12-24 17:01:01,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=d75391ba-4578-406c-b364-df5efed8d8a5&language=en_IN#,pending,2025-12-24 17:01:04,2025-12-24 17:06:04,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=6fc0ff0d-32e4-4a71-9fbb-26f12dd43701&language=en_IN#,pending,2025-12-24 17:02:32,2025-12-24 17:07:32,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=6fc0ff0d-32e4-4a71-9fbb-26f12dd43701&language=en_IN#,done,,,2025-12-24 17:02:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=d75391ba-4578-406c-b364-df5efed8d8a5&language=en_IN#,done,,,2025-12-24 17:04:19,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=4dd08e61-7c77-47bd-9a38-0536a93ee208&language=en_IN#,pending,2025-12-24 17:04:23,2025-12-24 17:09:23,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=fa85fccc-a70d-4ecd-aab1-e2a824a26418&language=en_IN#,pending,2025-12-24 17:05:13,2025-12-24 17:10:13,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=fa85fccc-a70d-4ecd-aab1-e2a824a26418&language=en_IN#,done,,,2025-12-24 17:05:16,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=d40a8cbf-6521-45c6-99fc-d71cdea54fa6&language=en_IN#,pending,2025-12-24 17:05:48,2025-12-24 17:10:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=d40a8cbf-6521-45c6-99fc-d71cdea54fa6&language=en_IN#,done,,,2025-12-24 17:05:51,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=2cdcef3e-4145-433a-869a-44604898ce0e&language=en_IN#,pending,2025-12-24 17:07:22,2025-12-24 17:12:22,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=2cdcef3e-4145-433a-869a-44604898ce0e&language=en_IN#,done,,,2025-12-24 17:07:26,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=276bb93e-2082-4fcb-9daa-1030956ead5d&language=en_IN#,pending,2025-12-24 17:07:32,2025-12-24 17:12:32,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=276bb93e-2082-4fcb-9daa-1030956ead5d&language=en_IN#,done,,,2025-12-24 17:08:13,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=711e1570-9b7b-4ee5-815c-60c79820e4b4&language=en_IN#,pending,2025-12-24 17:08:18,2025-12-24 17:13:18,,,,Assigned,OWNER,6811664913
+2025-12-24,HITESH,5102034892,https://www.amazon.in/ap/cvf/request?arb=4dd08e61-7c77-47bd-9a38-0536a93ee208&language=en_IN#,done,,,2025-12-24 17:08:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=226bc65a-aeec-4e01-aebd-b0328ebf39dd&language=en_IN#,pending,2025-12-24 17:08:55,2025-12-24 17:13:55,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=226bc65a-aeec-4e01-aebd-b0328ebf39dd&language=en_IN#,done,,,2025-12-24 17:08:57,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=711e1570-9b7b-4ee5-815c-60c79820e4b4&language=en_IN#,done,,,2025-12-24 17:10:31,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8f04faf1-82d1-42ab-94cc-a2b960bbcfc3&language=en_IN#,pending,2025-12-24 17:10:34,2025-12-24 17:15:34,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8f04faf1-82d1-42ab-94cc-a2b960bbcfc3&language=en_IN#,done,,,2025-12-24 17:10:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=f1c77318-8ba9-4203-95c1-78c2bebdf438&language=en_IN#,pending,2025-12-24 17:11:42,2025-12-24 17:16:42,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=f1c77318-8ba9-4203-95c1-78c2bebdf438&language=en_IN#,done,,,2025-12-24 17:11:48,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=bdf8f437-ed56-48de-b248-4c2a6bfafe91&language=en_IN#,pending,2025-12-24 17:11:51,2025-12-24 17:16:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=bdf8f437-ed56-48de-b248-4c2a6bfafe91&language=en_IN#,done,,,2025-12-24 17:11:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ee4cb560-3018-45ba-8de6-f7631860dc51&language=en_IN#,pending,2025-12-24 17:14:58,2025-12-24 17:19:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ee4cb560-3018-45ba-8de6-f7631860dc51&language=en_IN#,done,,,2025-12-24 17:15:00,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5c955bf0-826e-4071-9ce3-6750ca9052db&language=en_IN#,pending,2025-12-24 17:15:16,2025-12-24 17:20:16,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5c955bf0-826e-4071-9ce3-6750ca9052db&language=en_IN#,done,,,2025-12-24 17:15:19,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c218c75c-c56d-415c-801c-603887c2ef89&language=en_IN#,pending,2025-12-24 17:15:30,2025-12-24 17:20:30,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c218c75c-c56d-415c-801c-603887c2ef89&language=en_IN#,done,,,2025-12-24 17:15:40,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=51999cba-2969-4b43-951d-3c67b0d71acf&language=en_IN#,pending,2025-12-24 17:17:07,2025-12-24 17:22:07,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=51999cba-2969-4b43-951d-3c67b0d71acf&language=en_IN#,done,,,2025-12-24 17:17:12,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c6292f68-b153-4335-bd91-dd2746b94eaa&language=en_IN#,pending,2025-12-24 17:20:01,2025-12-24 17:25:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=c6292f68-b153-4335-bd91-dd2746b94eaa&language=en_IN#,done,,,2025-12-24 17:20:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de71a6a9-e7ae-4e40-995e-efc11d275c42&language=en_IN#,pending,2025-12-24 17:21:27,2025-12-24 17:26:27,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=de71a6a9-e7ae-4e40-995e-efc11d275c42&language=en_IN#,done,,,2025-12-24 17:21:30,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=821237c5-d2bd-47c3-b38c-8a597e6667c9&language=en_IN#,pending,2025-12-24 17:22:59,2025-12-24 17:27:59,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=821237c5-d2bd-47c3-b38c-8a597e6667c9&language=en_IN#,done,,,2025-12-24 17:23:05,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=181cb924-42a3-439d-9840-ad74eef99d1f&language=en_IN#,pending,2025-12-24 17:23:41,2025-12-24 17:28:41,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=181cb924-42a3-439d-9840-ad74eef99d1f&language=en_IN#,done,,,2025-12-24 17:23:45,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=6810de3c-ec11-4bc7-931f-5b756eeeccd5&language=en_IN#,pending,2025-12-24 17:24:57,2025-12-24 17:29:57,,,,Assigned,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=6810de3c-ec11-4bc7-931f-5b756eeeccd5&language=en_IN#,done,,,2025-12-24 17:25:00,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=d3c5ed46-9a2a-49fd-a6a1-e3e30b60addb&language=en_IN#,pending,2025-12-24 17:25:15,2025-12-24 17:30:15,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=d3c5ed46-9a2a-49fd-a6a1-e3e30b60addb&language=en_IN#,done,,,2025-12-24 17:25:24,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=aa25c189-3fbf-4aea-a2b6-e50f103543b1&language=en_IN#,pending,2025-12-24 17:25:55,2025-12-24 17:30:55,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=aa25c189-3fbf-4aea-a2b6-e50f103543b1&language=en_IN#,done,,,2025-12-24 17:25:58,,,Copied ✅,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=9ea18344-8fb5-4e51-8508-e8d074bd219b&language=en_IN#,pending,2025-12-24 17:27:40,2025-12-24 17:32:40,,,,Assigned,OWNER,6811664913
+2025-12-24,Nitin,2105743831,https://www.amazon.in/ap/cvf/request?arb=9ea18344-8fb5-4e51-8508-e8d074bd219b&language=en_IN#,done,,,2025-12-24 17:27:43,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=cbb6a19c-6545-4e5e-b8ad-526a40a06b4c&language=en_IN#,pending,2025-12-24 17:27:55,2025-12-24 17:32:55,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=cbb6a19c-6545-4e5e-b8ad-526a40a06b4c&language=en_IN#,done,,,2025-12-24 17:27:59,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e068f1ed-15df-4f11-9538-46ed3f748c6a&language=en_IN#,pending,2025-12-24 17:28:00,2025-12-24 17:33:00,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e068f1ed-15df-4f11-9538-46ed3f748c6a&language=en_IN#,done,,,2025-12-24 17:28:03,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=856c7492-9fb2-47dc-b86b-9dbd2fe1f6fb&language=en_IN#,pending,2025-12-24 17:29:07,2025-12-24 17:34:07,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=856c7492-9fb2-47dc-b86b-9dbd2fe1f6fb&language=en_IN#,done,,,2025-12-24 17:29:10,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5069d3cc-c86c-4df9-9459-e748711c34a0&language=en_IN#,pending,2025-12-24 17:30:07,2025-12-24 17:35:07,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=5069d3cc-c86c-4df9-9459-e748711c34a0&language=en_IN#,done,,,2025-12-24 17:30:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c29e3b8e-ee56-48a3-937f-17c8b733489e&language=en_IN#,pending,2025-12-24 17:31:08,2025-12-24 17:36:08,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c29e3b8e-ee56-48a3-937f-17c8b733489e&language=en_IN#,done,,,2025-12-24 17:31:11,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8597b843-1389-4dc8-b4eb-3439547bb04e&language=en_IN#,pending,2025-12-24 17:32:30,2025-12-24 17:37:30,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8597b843-1389-4dc8-b4eb-3439547bb04e&language=en_IN#,done,,,2025-12-24 17:32:33,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ad73e105-95b1-407f-930a-21193ee4fe0a&language=en_IN#,pending,2025-12-24 17:32:50,2025-12-24 17:37:50,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ad73e105-95b1-407f-930a-21193ee4fe0a&language=en_IN#,done,,,2025-12-24 17:32:55,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d9b8cebe-6efa-470f-a51b-b1684702bd81&language=en_IN#,pending,2025-12-24 17:33:51,2025-12-24 17:38:51,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d9b8cebe-6efa-470f-a51b-b1684702bd81&language=en_IN#,done,,,2025-12-24 17:33:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=161f312f-caee-4067-85ea-328967aefdf8&language=en_IN#,pending,2025-12-24 17:34:33,2025-12-24 17:39:33,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=161f312f-caee-4067-85ea-328967aefdf8&language=en_IN#,done,,,2025-12-24 17:34:36,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=dbf5fe47-8b46-492d-abc7-2d747d2926ea&language=en_IN#,pending,2025-12-24 17:38:36,2025-12-24 17:43:36,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=dbf5fe47-8b46-492d-abc7-2d747d2926ea&language=en_IN#,done,,,2025-12-24 17:38:40,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=288fbc0c-408a-4f2c-a01a-2f396b60406e&language=en_IN#,pending,2025-12-24 17:39:13,2025-12-24 17:44:13,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=288fbc0c-408a-4f2c-a01a-2f396b60406e&language=en_IN#,done,,,2025-12-24 17:39:17,,,Copied ✅,OWNER,6811664913
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=698a589e-3416-4b1d-a724-994cfa7e069b&language=en_IN#,pending,2025-12-24 17:40:28,2025-12-24 17:45:28,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Anmol,2077265237,https://www.amazon.in/ap/cvf/request?arb=698a589e-3416-4b1d-a724-994cfa7e069b&language=en_IN#,done,,,2025-12-24 17:40:32,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8ada46ba-0dc2-473d-a08c-c579cf56b669&language=en_IN#,pending,2025-12-24 17:43:01,2025-12-24 17:48:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=8ada46ba-0dc2-473d-a08c-c579cf56b669&language=en_IN#,done,,,2025-12-24 17:43:04,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8e034648-18c6-4f13-8394-91d16f43b4d0&language=en_IN#,pending,2025-12-24 17:43:19,2025-12-24 17:48:19,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=8e034648-18c6-4f13-8394-91d16f43b4d0&language=en_IN#,done,,,2025-12-24 17:43:22,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0df7ef0e-a847-4c2e-842f-80d867981b11&language=en_IN#,pending,2025-12-24 17:43:48,2025-12-24 17:48:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=0df7ef0e-a847-4c2e-842f-80d867981b11&language=en_IN#,done,,,2025-12-24 17:43:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5d10297d-203b-43dc-9e91-4900307bf27d&language=en_IN#,pending,2025-12-24 17:44:27,2025-12-24 17:49:27,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=5d10297d-203b-43dc-9e91-4900307bf27d&language=en_IN#,done,,,2025-12-24 17:44:31,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7338321d-e765-4543-a37d-d5863d2754fa&language=en_IN#,pending,2025-12-24 17:45:36,2025-12-24 17:50:36,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7338321d-e765-4543-a37d-d5863d2754fa&language=en_IN#,done,,,2025-12-24 17:45:52,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=63a7ce48-1d1a-40ec-9e1d-0ca66740635c&language=en_IN#,pending,2025-12-24 17:46:25,2025-12-24 17:51:25,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=63a7ce48-1d1a-40ec-9e1d-0ca66740635c&language=en_IN#,done,,,2025-12-24 17:46:30,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7ebddf12-64c5-4664-ad16-2312b8fc1e8b&language=en_IN#,pending,2025-12-24 17:46:42,2025-12-24 17:51:42,,,,Assigned,OWNER,6811664913
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7ebddf12-64c5-4664-ad16-2312b8fc1e8b&language=en_IN#,done,,,2025-12-24 17:46:52,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=5873e4dc-5615-48ab-b4c9-f4bc948d8841&language=en_IN#,pending,2025-12-24 17:47:23,2025-12-24 17:52:23,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=5873e4dc-5615-48ab-b4c9-f4bc948d8841&language=en_IN#,done,,,2025-12-24 17:47:27,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c6fdee6b-fa42-4482-874b-375775a9f479&language=en_IN#,pending,2025-12-24 17:48:07,2025-12-24 17:53:07,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c6fdee6b-fa42-4482-874b-375775a9f479&language=en_IN#,done,,,2025-12-24 17:48:09,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=6c897585-13a9-4a65-aa77-8fe1502d84a8&language=en_IN#,pending,2025-12-24 17:51:10,2025-12-24 17:56:10,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=6c897585-13a9-4a65-aa77-8fe1502d84a8&language=en_IN#,done,,,2025-12-24 17:51:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4ce708cc-26f8-4850-81b3-9071fb694789&language=en_IN#,pending,2025-12-24 17:51:42,2025-12-24 17:56:42,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4ce708cc-26f8-4850-81b3-9071fb694789&language=en_IN#,done,,,2025-12-24 17:51:45,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=4c87ec6b-6b2e-4658-bbed-1d93afbefd8c&language=en_IN#,pending,2025-12-24 17:54:01,2025-12-24 17:59:01,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=4c87ec6b-6b2e-4658-bbed-1d93afbefd8c&language=en_IN#,done,,,2025-12-24 17:54:04,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=8e362175-3fa3-49b5-9a1e-c75c9f136d7d&language=en_IN#,pending,2025-12-24 17:55:31,2025-12-24 18:00:31,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=8e362175-3fa3-49b5-9a1e-c75c9f136d7d&language=en_IN#,done,,,2025-12-24 17:55:34,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=fdd21ac5-b000-4182-81dd-2298c92e55ce&language=en_IN#,pending,2025-12-24 17:56:05,2025-12-24 18:01:05,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=fdd21ac5-b000-4182-81dd-2298c92e55ce&language=en_IN#,done,,,2025-12-24 17:56:08,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=fbbe5119-ac0c-4805-b248-3ceb3417e67a&language=en_IN#,pending,2025-12-24 17:58:12,2025-12-24 18:03:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=fbbe5119-ac0c-4805-b248-3ceb3417e67a&language=en_IN#,done,,,2025-12-24 17:58:15,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=14e097b9-0f48-481f-980e-5184b642ab4f&language=en_IN#,pending,2025-12-24 17:58:48,2025-12-24 18:03:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=b223c549-09c7-403e-b80b-559bcf1fed0c&language=en_IN#,pending,2025-12-24 17:58:51,2025-12-24 18:03:51,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=14e097b9-0f48-481f-980e-5184b642ab4f&language=en_IN#,done,,,2025-12-24 17:58:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=b223c549-09c7-403e-b80b-559bcf1fed0c&language=en_IN#,done,,,2025-12-24 17:58:55,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ff9e536d-4a9e-4195-bca1-3b77efaba38b&language=en_IN#,pending,2025-12-24 18:00:00,2025-12-24 18:05:00,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ff9e536d-4a9e-4195-bca1-3b77efaba38b&language=en_IN#,done,,,2025-12-24 18:00:05,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=e1bad8cd-1610-412c-b547-f900aa95c773&language=en_IN#,pending,2025-12-24 18:02:47,2025-12-24 18:07:47,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=e1bad8cd-1610-412c-b547-f900aa95c773&language=en_IN#,done,,,2025-12-24 18:02:50,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d3f14010-873c-4c14-b728-3765bcca85ad&language=en_IN#,pending,2025-12-24 18:02:52,2025-12-24 18:07:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=d3f14010-873c-4c14-b728-3765bcca85ad&language=en_IN#,done,,,2025-12-24 18:02:56,,,Copied ✅,OWNER,6811664913
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=0c6ffcae-e417-4baf-a6d8-511eea11f4b8&language=en_IN#,pending,2025-12-24 18:03:40,2025-12-24 18:08:40,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=0c6ffcae-e417-4baf-a6d8-511eea11f4b8&language=en_IN#,done,,,2025-12-24 18:03:44,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=37259802-0f54-4ad9-8ccb-e61d02e53fb8&language=en_IN#,pending,2025-12-24 18:06:43,2025-12-24 18:11:43,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=37259802-0f54-4ad9-8ccb-e61d02e53fb8&language=en_IN#,done,,,2025-12-24 18:06:53,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a5093a15-07c4-4ee7-a0ef-2428dd057e0b&language=en_IN#,pending,2025-12-24 18:07:08,2025-12-24 18:12:08,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a5093a15-07c4-4ee7-a0ef-2428dd057e0b&language=en_IN#,done,,,2025-12-24 18:07:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=63c5a1e4-2801-4726-a8c0-dc9c3037bff8&language=en_IN#,pending,2025-12-24 18:07:39,2025-12-24 18:12:39,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4c981edc-c9f6-4c42-bc1a-6a13740bbeaa&language=en_IN#,pending,2025-12-24 18:07:42,2025-12-24 18:12:42,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=63c5a1e4-2801-4726-a8c0-dc9c3037bff8&language=en_IN#,done,,,2025-12-24 18:07:44,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=4c981edc-c9f6-4c42-bc1a-6a13740bbeaa&language=en_IN#,done,,,2025-12-24 18:07:47,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=cc464c16-f471-4b3d-b516-51d9f17336d0&language=en_IN#,pending,2025-12-24 18:09:04,2025-12-24 18:14:04,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=cc464c16-f471-4b3d-b516-51d9f17336d0&language=en_IN#,done,,,2025-12-24 18:09:07,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=493b80ef-70e8-4974-a028-25872b6a5115&language=en_IN#,pending,2025-12-24 18:09:51,2025-12-24 18:14:51,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=493b80ef-70e8-4974-a028-25872b6a5115&language=en_IN#,done,,,2025-12-24 18:09:55,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=401e5818-d697-4b68-8e0c-d5c22960be3a&language=en_IN#,pending,2025-12-24 18:10:14,2025-12-24 18:15:14,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=401e5818-d697-4b68-8e0c-d5c22960be3a&language=en_IN#,done,,,2025-12-24 18:10:18,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=7e0be157-d7d2-448d-bc07-c7d074c54c3a&language=en_IN#,pending,2025-12-24 18:11:29,2025-12-24 18:16:29,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=7e0be157-d7d2-448d-bc07-c7d074c54c3a&language=en_IN#,done,,,2025-12-24 18:11:32,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a74e097b-106c-4aad-8f44-fd660c568d42&language=en_IN#,pending,2025-12-24 18:11:47,2025-12-24 18:16:47,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a74e097b-106c-4aad-8f44-fd660c568d42&language=en_IN#,done,,,2025-12-24 18:11:49,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ebc883fa-c3fe-408f-9518-aa9e5c67387e&language=en_IN#,pending,2025-12-24 18:14:31,2025-12-24 18:19:31,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=ebc883fa-c3fe-408f-9518-aa9e5c67387e&language=en_IN#,done,,,2025-12-24 18:14:46,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=46dc6126-218a-465a-84a7-13d5d8a9791f&language=en_IN#,pending,2025-12-24 18:14:52,2025-12-24 18:19:52,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=14ec04af-af86-42af-b07f-a73e2179f2cd&language=en_IN#,pending,2025-12-24 18:14:54,2025-12-24 18:19:54,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=46dc6126-218a-465a-84a7-13d5d8a9791f&language=en_IN#,done,,,2025-12-24 18:14:56,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=14ec04af-af86-42af-b07f-a73e2179f2cd&language=en_IN#,done,,,2025-12-24 18:14:58,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1b68a7c1-ad03-448e-ac2b-4426a2b63f66&language=en_IN#,pending,2025-12-24 18:15:44,2025-12-24 18:20:44,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=1b68a7c1-ad03-448e-ac2b-4426a2b63f66&language=en_IN#,done,,,2025-12-24 18:15:47,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=9280b5b4-4e1b-4e0f-9613-a7df08e2ef3f&language=en_IN#,pending,2025-12-24 18:17:15,2025-12-24 18:22:15,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=9280b5b4-4e1b-4e0f-9613-a7df08e2ef3f&language=en_IN#,done,,,2025-12-24 18:17:18,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e29bf176-eddf-4ae2-9418-1f761ffa1319&language=en_IN#,pending,2025-12-24 18:17:47,2025-12-24 18:22:47,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=e29bf176-eddf-4ae2-9418-1f761ffa1319&language=en_IN#,done,,,2025-12-24 18:17:50,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d3c69465-f4cf-47fa-9dcc-057329afc5eb&language=en_IN#,pending,2025-12-24 18:19:08,2025-12-24 18:24:08,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=d3c69465-f4cf-47fa-9dcc-057329afc5eb&language=en_IN#,done,,,2025-12-24 18:19:11,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=b275fb95-1bb0-4828-88ce-e8af08bedd79&language=en_IN#,pending,2025-12-24 18:19:14,2025-12-24 18:24:14,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=b275fb95-1bb0-4828-88ce-e8af08bedd79&language=en_IN#,done,,,2025-12-24 18:19:17,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=df862aa8-c3ab-4b8a-a847-fdd0faba049d&language=en_IN#,pending,2025-12-24 18:19:58,2025-12-24 18:24:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=df862aa8-c3ab-4b8a-a847-fdd0faba049d&language=en_IN#,done,,,2025-12-24 18:20:01,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=76472029-cc08-4975-b829-73a853bb3ca8&language=en_IN#,pending,2025-12-24 18:20:27,2025-12-24 18:25:27,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=76472029-cc08-4975-b829-73a853bb3ca8&language=en_IN#,done,,,2025-12-24 18:20:35,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=829d39db-8503-419a-99e9-943925f873cd&language=en_IN#,pending,2025-12-24 18:21:27,2025-12-24 18:26:27,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=829d39db-8503-419a-99e9-943925f873cd&language=en_IN#,done,,,2025-12-24 18:21:41,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=4ed8b7be-f421-44ae-9ff2-fb8a6d491994&language=en_IN#,pending,2025-12-24 18:22:10,2025-12-24 18:27:10,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=4ed8b7be-f421-44ae-9ff2-fb8a6d491994&language=en_IN#,done,,,2025-12-24 18:22:13,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7a8c766e-a465-4987-9a6b-d61ccf5d0c79&language=en_IN#,pending,2025-12-24 18:22:48,2025-12-24 18:27:48,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=8688bc0e-5fe2-48f0-9a06-0edfad3b3a37&language=en_IN#,pending,2025-12-24 18:22:54,2025-12-24 18:27:54,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Sejal,8434911714,https://www.amazon.in/ap/cvf/request?arb=8688bc0e-5fe2-48f0-9a06-0edfad3b3a37&language=en_IN#,done,,,2025-12-24 18:22:58,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a1ba307e-afbc-4a3b-831a-57b6233bce72&language=en_IN#,pending,2025-12-24 18:23:14,2025-12-24 18:28:14,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a1ba307e-afbc-4a3b-831a-57b6233bce72&language=en_IN#,done,,,2025-12-24 18:23:17,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=7a8c766e-a465-4987-9a6b-d61ccf5d0c79&language=en_IN#,done,,,2025-12-24 18:23:27,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=699b371a-525b-4d49-bd5d-32c5ec7f4328&language=en_IN#,pending,2025-12-24 18:25:17,2025-12-24 18:30:17,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=699b371a-525b-4d49-bd5d-32c5ec7f4328&language=en_IN#,done,,,2025-12-24 18:25:21,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a1e97b6e-4e00-4bbe-84b4-995010d3217f&language=en_IN#,pending,2025-12-24 18:26:22,2025-12-24 18:31:22,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a1e97b6e-4e00-4bbe-84b4-995010d3217f&language=en_IN#,done,,,2025-12-24 18:26:25,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ee071a6a-b406-49bc-a85b-657dad130815&language=en_IN#,pending,2025-12-24 18:26:39,2025-12-24 18:31:39,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=ee071a6a-b406-49bc-a85b-657dad130815&language=en_IN#,done,,,2025-12-24 18:26:42,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=bd49cf69-47cf-483f-b75d-40c653f7157b&language=en_IN#,pending,2025-12-24 18:26:58,2025-12-24 18:31:58,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=bd49cf69-47cf-483f-b75d-40c653f7157b&language=en_IN#,done,,,2025-12-24 18:27:01,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=0e30cafb-fbb6-44f6-9f93-3bc29fe3aaaa&language=en_IN#,pending,2025-12-24 18:27:19,2025-12-24 18:32:19,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=0e30cafb-fbb6-44f6-9f93-3bc29fe3aaaa&language=en_IN#,done,,,2025-12-24 18:27:23,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=41b2e351-3721-4d15-b088-dbd1a328291a&language=en_IN#,pending,2025-12-24 18:29:37,2025-12-24 18:34:37,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=41b2e351-3721-4d15-b088-dbd1a328291a&language=en_IN#,done,,,2025-12-24 18:29:40,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=13ff3286-919e-445b-b476-6f02586cf706&language=en_IN#,pending,2025-12-24 18:29:55,2025-12-24 18:34:55,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jatin,5558210529,https://www.amazon.in/ap/cvf/request?arb=13ff3286-919e-445b-b476-6f02586cf706&language=en_IN#,done,,,2025-12-24 18:29:58,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=b56852eb-0cd9-476f-afd7-a4621f22b260&language=en_IN#,pending,2025-12-24 18:32:18,2025-12-24 18:37:18,,,,Assigned,OWNER,6811664913
+2025-12-24,Manjeet,5323664964,https://www.amazon.in/ap/cvf/request?arb=b56852eb-0cd9-476f-afd7-a4621f22b260&language=en_IN#,done,,,2025-12-24 18:32:21,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=693e8229-866a-48f0-a769-11348d7cbc75&language=en_IN#,pending,2025-12-24 18:33:58,2025-12-24 18:38:58,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=693e8229-866a-48f0-a769-11348d7cbc75&language=en_IN#,done,,,2025-12-24 18:34:01,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=51a5a2de-eb1a-4c3e-875e-6655baabddd1&language=en_IN#,pending,2025-12-24 18:34:48,2025-12-24 18:39:48,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=51a5a2de-eb1a-4c3e-875e-6655baabddd1&language=en_IN#,done,,,2025-12-24 18:34:50,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=05e25c0f-b981-42dc-8a90-ba2b40780d1d&language=en_IN#,pending,2025-12-24 18:35:12,2025-12-24 18:40:12,,,,Assigned,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=05e25c0f-b981-42dc-8a90-ba2b40780d1d&language=en_IN#,done,,,2025-12-24 18:35:14,,,Copied ✅,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c9c689d3-e48f-4cd1-a0b6-7a33a2a64820&language=en_IN#,pending,2025-12-24 18:37:39,2025-12-24 18:42:39,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=c9c689d3-e48f-4cd1-a0b6-7a33a2a64820&language=en_IN#,done,,,2025-12-24 18:37:41,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c0d68cf5-4aaf-442d-8f76-1de0046ded7c&language=en_IN#,pending,2025-12-24 18:39:30,2025-12-24 18:44:30,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c0d68cf5-4aaf-442d-8f76-1de0046ded7c&language=en_IN#,done,,,2025-12-24 18:39:33,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=720c8eee-9f47-4667-8031-785889d1fe67&language=en_IN#,pending,2025-12-24 18:40:52,2025-12-24 18:45:52,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=720c8eee-9f47-4667-8031-785889d1fe67&language=en_IN#,done,,,2025-12-24 18:40:54,,,Copied ✅,OWNER,6811664913
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c79bffd6-95e0-420d-bca1-9da93a69781a&language=en_IN#,pending,2025-12-24 18:41:48,2025-12-24 18:46:48,,,,Assigned,ADMIN Ansari,5737403303
+2025-12-24,Jass,6135604988,https://www.amazon.in/ap/cvf/request?arb=c79bffd6-95e0-420d-bca1-9da93a69781a&language=en_IN#,done,,,2025-12-24 18:41:51,,,Copied ✅,ADMIN Ansari,5737403303
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a3842a3f-a437-4aba-803c-c64aeccf9fd6&language=en_IN#,pending,2025-12-24 18:43:46,2025-12-24 18:48:46,,,,Assigned,OWNER,6811664913
+2025-12-24,Ayush,7082263233,https://www.amazon.in/ap/cvf/request?arb=a3842a3f-a437-4aba-803c-c64aeccf9fd6&language=en_IN#,done,,,2025-12-24 18:43:48,,,Copied ✅,OWNER,6811664913
